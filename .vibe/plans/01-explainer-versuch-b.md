@@ -188,6 +188,56 @@ checks and what it cannot; how a later agent adds a chapter. It becomes the cont
 (`explainer-representation-explained`); per page its prerequisites the app does not practise, and which get a recap
 page, which a link. -->
 
+### Komponenten (nach den Angaben im Auftrag, neu gebaut)
+- `ReglerLeiste.vue`: nur Anzeige und Auswahl. Zwei Pole, fünf Stufen als Optionsfelder. Kein `answer`.
+- `Regler.vue` + `Regler.ts` (feste Aufgaben, Auswahl zufällig): Modus `einordnen` (Stufe wählen und die Merkmale
+  ankreuzen, die man an der Äußerung zeigen kann), `fassung` (zu einer Zielstufe die passende Fassung einer Botschaft
+  wählen), `reihe` (Äußerungen entlang der Pole ordnen). `check`: Stufe liegt in den erlaubten Stufen der Aufgabe,
+  Merkmale stimmen; in `reihe` die Reihenfolge. `reason`: nennt das Merkmal, das übersehen wurde oder nicht vorkommt,
+  nie die Stufe.
+- `WirkRegler.vue` + `WirkRegler.ts` (erzeugt, Kapitel 5): neutrale Aussage plus null bis drei Mittel (Schlagwort,
+  beschönigendes Wort, suggestive Frage, Verallgemeinerung, rhetorische Frage), jedes mit Gewicht; die Stufe folgt aus
+  der Summe. `reason`: je Mittel die entlarvende Frage.
+- `Stil.ts` (Modul): Verb-Nomen-Paare mit Genus und Genitiv; Baupläne mit Subjekt, Verb, Zeitverhältnis, Ergänzung.
+- `StilUmbau.vue` + `.ts` (erzeugt): ein Satz und drei Umformungen (eine richtig, falscher Kasus, verschobener Sinn);
+  schwer: Satzkarten ordnen. `reason`: welches Verb zu welchem Nomen wurde, wohin das Subjekt gewandert ist.
+- `StilRegler.vue` + `.ts` (erzeugt): Satz aus dem Bauplan auf „Verbalstil – Nominalstil“ einordnen.
+- `Wortnetz.vue` + `Wortnetz.ts`: Kernwort in der Mitte, Kandidaten darum. Modus `verbindungen` (je Kandidat den
+  Namen wählen: Synonym, Gegenwort, Oberbegriff, Unterbegriff, Wortfamilie, keine; mit Probe) und `steckbrief` (Feld
+  `ursache` oder `wertung` füllen). `reason` bei `wertung`: nennt das Synonym mit anderer Wertung.
+- `ZweiEbenen.vue` + `ZweiEbenen.ts`: Situation, Äußerung, je Ebene drei Deutungen. `reason`: zeigt das Signal der
+  Beziehungsebene.
+- Nicht prüfbar: frei umgeschriebene Sätze. Dafür `open-task` mit Prüfpunkten; deshalb bekommt jede Seite `scope`.
+
+### Seiten: Einstieg, Wechsel, Ertrag
+Keine Rahmengeschichte (Auftrag: kurze Äußerungen und Textausschnitte).
+
+| Seite | Einstieg (Fund) | Übungen in dieser Folge | Ertrag |
+|---|---|---|---|
+| wandel/ursachen | vier Wörter, zwei davon jünger als die Großeltern | Sortieren nach Ursache, Wortnetz-Steckbrief `ursache`, Auswahl, Grenzfall | Ursachen mit Beispiel erklären |
+| wandel/frueher-heute | Anfang „Froschkönig“ (1857) | Sortieren alt/heute, „wegen“ mit Kasus, buk/backte, offene Aufgabe: drei Unterschiede begründen | alten Text vergleichen |
+| dialekt/merkmale | dieselbe Backware, vier Namen | Zuordnen Wort–Region, Merkmalart sortieren, Laute, Artikel | Merkmale benennen |
+| dialekt/passend | derselbe Satz in drei Stufen | Regler einordnen, Regler Fassung, Regler Reihe, offene Aufgabe | begründen, wann Dialekt passt |
+| stil/erkennen | zwei Sätze zur Kühlschrank-Landung | StilRegler, Auswahl, Sortieren, Grenzfall Nutzen/Schaden | Stil erkennen |
+| stil/umformen | Behördensatz | StilUmbau, Zuordnen Verb–Nomen, Zeitverhältnis, offene Aufgabe | in beide Richtungen umformen |
+| stil/fachsprache | Versuchsbeschreibung | Wortnetz Fachwort–Alltagswort, Sortieren der Merkmale, Regler „Alltags- – Fachsprache“, offene Aufgabe | Merkmale beschreiben |
+| ebenen/trennen | „Du hast schon wieder das Licht angelassen.“ | ZweiEbenen, Signale sortieren, Auswahl, ZweiEbenen mit Regieangabe | beide Ebenen trennen |
+| ebenen/streit | kurzes Streitgespräch | Regler Sache/Beziehung, Störung erklären, Umschreibung wählen, offene Aufgabe | Streit entschärfen |
+| beeinflussen/woerter | zwei Schlagzeilen zum selben Preis | Wortnetz `wertung`, Sortieren der Mittel, Auswahl | Wertung erkennen |
+| beeinflussen/saetze | „Sie wollen doch auch nicht, dass …?“ | WirkRegler, Sortieren, Text markieren per Auswahl, offene Aufgabe | informierend umschreiben |
+| abwertung/muster | „Die aus der 9c sind alle …“ | Muster sortieren, „gilt das für jeden?“, Regler sachlich/abwertend, Grenzfall | Muster erkennen |
+| abwertung/vermeiden | ein nett gemeintes Klischee | Wortnetz `wertung`, Regler Fassung, Auswahl, offene Aufgabe | genau über einen Menschen und eine Sache schreiben |
+
+Kapitel 6 nutzt nur erfundene Gruppen (Fans des FC Wolkenkuckucksheim, Klasse 9c, Bewohner des Planeten Zork) und
+schreibt keine Schimpfwörter aus.
+
+### Figuren und Daten
+Figuren: `quote` für Texte, `table` für Merkmale, die Komponenten selbst. Keine Bilder von anderen. Daten: feste
+Aufgaben stehen als `props` an der Seite, die sie nutzt.
+
+### Weitere Kapitel
+Kapitelordner anlegen, Seiten in `chapter.yaml`, Kapitel in `src/app.yaml`, Aufgaben als `props` der Komponenten.
+
 ## Code
 
 <!--
