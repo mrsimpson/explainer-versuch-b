@@ -4,7 +4,7 @@
 archetype: explainer
 phase: code
 prePushFailures: 0
-failedChecks: {}
+failedChecks: { checks-pass: 1 }
 ---
 
 # Plan: explainer-versuch-b, first version
@@ -37,6 +37,7 @@ und wirkt (AUFTRAG.md).
 - Eigene Komponenten `Regler`, `Wortnetz`, `ZweiEbenen`, nach den Angaben im Auftrag neu gebaut (ohne `docs/konzepte/`).
   Aus `stil.ts` wird `src/components/Stil.ts`: Die Laufzeit erlaubt in `components/` nur Dateinamen in PascalCase.
 - Kein Vorbild, keine vorhandene App angesehen.
+- `scope`: ja, auf jeder Seite: Die App hat offene Aufgaben, die ein Tutor nur mit `scope` beurteilt.
 - Keine Prüfer (Learner Check, Subject Check, Whole-app Check): erster Entwurf.
 
 ## Notes
@@ -261,14 +262,14 @@ Kapitelordner anlegen, Seiten in `chapter.yaml`, Kapitel in `src/app.yaml`, Aufg
 
 - [x] Load skill `lernapps-cli`. Create the app as its section "Create" says:
       `npx --no -- lernapps create --archetype explainer`.
-- [ ] Fill the content guide `.agents/skills/app-content/SKILL.md` from "Notes" and "Content method": every heading,
+- [x] Fill the content guide `.agents/skills/app-content/SKILL.md` from "Notes" and "Content method": every heading,
       no "FILL IN" left. Commit it before any content.
-- [ ] Load skill `lernapps-explainer`.
-- [ ] Load skill `lernapps-content-questions`. Read whole, with your file tool, each reference that "Read when" of
+- [x] Load skill `lernapps-explainer`.
+- [x] Load skill `lernapps-content-questions`. Read whole, with your file tool, each reference that "Read when" of
       skill `lernapps-explainer` names for this app's content.
-- [ ] Decide whether the app needs `scope`, as "`scope`" in
+- [x] Decide whether the app needs `scope`, as "`scope`" in
       `.agents/skills/lernapps-explainer/references/structure.md` says. Write the choice under "Key decisions".
-- [ ] Musterseite bauen: ebenen/trennen mit ZweiEbenen, Wiederholungsseite Kommunikationsmodell, vier Übungsarten; zeigt Sachebene und Beziehungsebene getrennt.
+- [x] Musterseite bauen: ebenen/trennen mit ZweiEbenen, Wiederholungsseite Kommunikationsmodell, vier Übungsarten; zeigt Sachebene und Beziehungsebene getrennt.
 <!-- tasks: pattern (1 added): the one page or screen that is the pattern for the others -->
 - [ ] Load skill `lernapps-learner-check` and do its learner check on the pattern page. Fix what it finds.
 - [ ] Do the subject check of skill `lernapps-learner-check` on the pattern page. Fix what it finds.

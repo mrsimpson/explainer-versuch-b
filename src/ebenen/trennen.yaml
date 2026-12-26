@@ -1,0 +1,193 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Zwei Ebenen trennen
+description: In einer Äußerung Sachebene und Beziehungsebene unterscheiden und die Signale dafür finden.
+competencies: [sach-und-beziehungsebene]
+scope: |
+  Jede Äußerung in einem Gespräch hat eine Sachebene und eine Beziehungsebene. Die Sachebene ist, worüber gesprochen
+  wird: eine Tatsache, eine Bitte, ein Zustand. Die Beziehungsebene zeigt, wie die sprechende Person zur anderen steht:
+  ob sie sich ärgert, sie achtet, sie für nachlässig hält. Signale der Beziehungsebene sind Wörter wie „schon wieder“,
+  „immer“ oder „etwa“, die Anrede, der Ton und die Körpersprache. Derselbe Sachinhalt kann je nach Signal ganz anders
+  wirken. Ohne Situation und Ton lässt sich die Beziehungsebene oft nicht sicher bestimmen, aber sie ist trotzdem da.
+blocks:
+  - type: section
+    id: einstieg
+    title: Ein Satz, zwei Reaktionen
+    blocks:
+      - type: quote
+        text: Du hast schon wieder das Licht im Bad angelassen.
+        origin:
+          author: ein Elternteil am Abend
+        source: eigenes Beispiel
+        licence: CC0-1.0
+      - type: text
+        text: |
+          Jonas ruft zurück: „Ja, ich mach es aus.“ Seine Schwester hätte gerufen: „Immer meckerst du an mir rum!“
+          Beide haben denselben Satz gehört. Warum streitet die eine und der andere nicht?
+  - type: section
+    id: erklaerung
+    title: Zwei Ebenen in einem Satz
+    blocks:
+      - type: text
+        text: |
+          Der Satz sagt zweierlei zugleich. Über die Sache sagt er: Im Bad brennt Licht. Über die beiden sagt er: Ich
+          ärgere mich, weil du nicht darauf achtest. Jonas antwortet auf die Sache, seine Schwester auf die Beziehung.
+      - type: table
+        caption: Woran erkennst du die Beziehungsebene?
+        header: [Signal, Beispiel]
+        rowHeaders: true
+        rows:
+          - [Wörter, "„schon wieder“, „immer“, „etwa“"]
+          - [Anrede, "„Schätzchen“, „Frau Yilmaz“, „du da“"]
+          - [Ton, "laut, spöttisch, seufzend, freundlich"]
+          - [Körpersprache, "Augen verdrehen, lächeln, Arme verschränken"]
+      - type: definition
+        term: Sachebene
+        explanation: Worüber gesprochen wird, also die Tatsache, die Frage oder die Bitte.
+      - type: definition
+        term: Beziehungsebene
+        explanation: Was eine Äußerung darüber zeigt, wie die sprechende Person zur anderen steht.
+  - type: section
+    id: uebung
+    title: Übung
+    blocks:
+      - type: vue-component
+        id: ebenen-trennen
+        component: ZweiEbenen
+        props:
+          sacheTitle: Sachebene
+          beziehungTitle: Beziehungsebene
+          tasks:
+            - situation: Abends in der Küche.
+              speaker: Mutter
+              utterance: Du hast schon wieder das Licht im Bad angelassen.
+              sache:
+                - Im Bad brennt noch Licht.
+                - Strom ist in letzter Zeit teuer geworden.
+                - Die Lampe im Bad geht nicht mehr aus.
+              beziehung:
+                - Ich ärgere mich, weil dir das öfter passiert.
+                - Ich sorge mich, dass du zu wenig schläfst.
+                - Ich freue mich, dass du im Bad warst.
+              signal: "„schon wieder“ heißt: Das passiert nicht zum ersten Mal."
+            - situation: Gruppenarbeit, kurz vor der Abgabe.
+              speaker: Cem
+              utterance: Hast du deinen Teil etwa immer noch nicht fertig?
+              sache:
+                - Dein Teil der Arbeit fehlt noch.
+                - Die Abgabe wurde verschoben.
+                - Dein Teil ist zu lang geworden.
+              beziehung:
+                - Ich halte dich für unzuverlässig.
+                - Ich biete dir in Ruhe meine Hilfe an.
+                - Ich bewundere, wie gründlich du arbeitest.
+              signal: "„etwa immer noch nicht“ klingt, als hätte er nichts anderes von dir erwartet."
+            - situation: Ihr wart um drei verabredet, du kommst zehn Minuten später.
+              speaker: Mila
+              utterance: Na, auch schon da?
+              sache:
+                - Du bist später gekommen als abgemacht.
+                - Mila weiß nicht, ob du schon angekommen bist.
+                - Mila fragt, um wie viel Uhr ihr verabredet wart.
+              beziehung:
+                - Ich habe mich versetzt gefühlt und zeige das mit Spott.
+                - Ich staune, wie pünktlich du bist.
+                - Ich habe gar nicht bemerkt, dass du gefehlt hast.
+              signal: "Die Frage braucht keine Antwort, und „auch schon“ klingt spöttisch."
+            - situation: Nach dem Training. Die Trainerin lächelt und reicht Lea den Beutel.
+              speaker: Trainerin
+              utterance: Lea, könntest du bitte die Hütchen einsammeln?
+              sache:
+                - Die Hütchen sollen eingesammelt werden.
+                - Lea hat die Hütchen verloren.
+                - Das Training beginnt gleich.
+              beziehung:
+                - Ich bitte dich freundlich und traue dir das zu.
+                - Ich will dich für einen Fehler bestrafen.
+                - Ich glaube nicht, dass du das schaffst.
+              signal: Vorname, „bitte“, eine Bitte in Frageform und ein Lächeln.
+            - situation: Beim Essen. Dein Bruder verdreht die Augen.
+              speaker: Bruder
+              utterance: Du immer mit deinem Handy!
+              sache:
+                - Du schaust gerade auf dein Handy.
+                - Dein Handy ist neu.
+                - Der Akku deines Handys ist leer.
+              beziehung:
+                - Ich bin genervt, weil du mich nicht beachtest.
+                - Ich beneide dich freundlich um das Gerät.
+                - Ich möchte, dass du mir etwas erklärst.
+              signal: "„immer“ und das Augenverdrehen machen aus einem Moment eine Eigenschaft von dir."
+        examples:
+          accepted:
+            - answer: { sache: 0, beziehung: 0 }
+          rejected:
+            - answer: { sache: 1, beziehung: 1 }
+            - answer: { sache: 0, beziehung: 2 }
+      - type: categorization
+        id: signale-sortieren
+        text: Welche Art von Signal trägt hier die Beziehungsebene?
+        criterion: Art des Signals
+        explanation: Die Beziehungsebene steckt in Wörtern und Anreden, aber auch im Klang und in der Körpersprache.
+        categories: [Wort, Anrede, Ton, Körpersprache]
+        items:
+          - text: "„schon wieder“"
+            category: Wort
+            hint: Ist das etwas, das gesagt wird, das man hört oder das man sieht?
+            reason: Die beiden Wörter machen aus einem Vorfall eine Wiederholung.
+          - text: "„Na, Schätzchen“ zu einer Mitschülerin, die sich meldet"
+            category: Anrede
+            hint: Die Wörter sprechen die andere Person auf eine besondere Art an.
+            reason: Wie jemand angeredet wird, zeigt Nähe, Achtung oder Spott.
+          - text: eine Antwort, die laut und scharf gesprochen wird
+            category: Ton
+            hint: Hier geht es darum, wie etwas klingt.
+            reason: Lautstärke und Klang gehören zum Ton.
+          - text: die Arme verschränken und wegschauen
+            category: Körpersprache
+            hint: Das hört man nicht.
+            reason: Haltung und Blick sprechen mit, auch ohne ein Wort.
+          - text: "„Frau Yilmaz“ statt „du“"
+            category: Anrede
+            hint: Es geht darum, wie die andere Person genannt wird.
+            reason: Die förmliche Anrede zeigt Abstand oder Achtung.
+          - text: ein tiefes Seufzen vor dem Satz
+            category: Ton
+            hint: Das ist zu hören, aber kein Wort.
+            reason: Seufzen gehört zum Klang der Äußerung.
+      - type: single-choice
+        id: bus-seufzen
+        text: |
+          Dein Vater sieht dich um 7.30 Uhr im Schlafanzug, seufzt und sagt: „Der Bus kommt um 7.40 Uhr.“ Was steckt
+          auf der Beziehungsebene?
+        options:
+          - text: Ich bin ungeduldig mit dir, weil du trödelst.
+            correct: true
+            info: Seufzen und Situation zeigen, wie er gerade zu dir steht.
+          - text: Der Bus fährt um 7.40 Uhr ab.
+            correct: false
+            info: Das ist die Sachebene. Sie sagt nichts darüber, wie ihr zueinander steht.
+          - text: Ich finde Busfahren anstrengend.
+            correct: false
+            info: Davon sagt weder der Satz noch die Situation etwas. Das Seufzen gilt deinem Verhalten.
+          - text: Du darfst heute zu Hause bleiben.
+            correct: false
+            info: Er erinnert dich gerade an den Bus. Das Seufzen drückt Ungeduld aus.
+        explanation: Der Satz klingt wie eine reine Auskunft. Erst Situation und Ton zeigen die Beziehungsebene.
+      - type: multiple-choice
+        id: fenster-ist-offen
+        text: |
+          „Das Fenster ist offen.“ Du liest nur diesen Satz, ohne Situation und ohne Ton. Welche Aussagen stimmen?
+        options:
+          - text: Die Sache bleibt gleich, ob jemand freundlich oder gereizt spricht.
+            correct: true
+            info: In beiden Fällen geht es darum, dass das Fenster offen ist.
+          - text: Wie die beiden zueinander stehen, lässt sich so nicht sicher sagen.
+            correct: true
+            info: Dafür fehlen Ton, Körpersprache und Vorgeschichte.
+          - text: Der Satz hat keine Beziehungsebene, weil kein Signalwort darin steht.
+            correct: false
+            info: Sobald ihn jemand zu jemandem sagt, kommt die Beziehung mit, etwa durch den Ton.
+          - text: Auf der Sachebene bedeutet der Satz, dass du das Fenster schließen sollst.
+            correct: false
+            info: Auf der Sachebene steht nur, was über das Fenster gesagt wird. Ob du handeln sollst, hängt an Situation und Ton.
+        explanation: Die Sache steht im Satz. Die Beziehungsebene entsteht erst zwischen zwei Menschen in einer Situation.
