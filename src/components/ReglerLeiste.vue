@@ -7,15 +7,15 @@ import { STUFEN, stufenName } from "./ReglerLeiste.ts";
 const props = defineProps<{
   links: string;
   rechts: string;
-  /** The stage chosen or, with fest, shown. */
-  stufe?: number | undefined;
+  /** The stage chosen or, with fest, shown; 0: none yet. */
+  stufe: number;
   /** Only show the stage, as a target. */
   fest?: boolean;
 }>();
 const emit = defineEmits<{ waehlen: [number] }>();
 const id = useId();
 const name = computed(() =>
-  props.stufe === undefined ? "noch nicht gewählt" : stufenName(props.stufe, props.links, props.rechts),
+  props.stufe === 0 ? "noch nicht gewählt" : stufenName(props.stufe, props.links, props.rechts),
 );
 </script>
 

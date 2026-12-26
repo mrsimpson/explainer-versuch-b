@@ -69,7 +69,7 @@ function schiebe(position: number, step: number): void {
     <p v-if="task.situation">{{ task.situation }}</p>
     <template v-if="modus === 'einordnen'">
       <p class="regler-satz">„{{ task.text }}“</p>
-      <ReglerLeiste :links="links" :rechts="rechts" :stufe="stufe" @waehlen="waehleStufe" />
+      <ReglerLeiste :links="links" :rechts="rechts" :stufe="stufe ?? 0" @waehlen="waehleStufe" />
       <fieldset>
         <legend>Welche Merkmale zeigst du an der Äußerung?</legend>
         <label v-for="(m, i) in task.merkmale" :key="i">
@@ -80,7 +80,7 @@ function schiebe(position: number, step: number): void {
     </template>
     <template v-else-if="modus === 'fassung'">
       <p class="regler-satz">{{ task.text }}</p>
-      <ReglerLeiste :links="links" :rechts="rechts" :stufe="task.ziel" fest />
+      <ReglerLeiste :links="links" :rechts="rechts" :stufe="task.ziel ?? 0" fest />
       <fieldset>
         <legend>Welche Fassung steht auf dieser Stufe?</legend>
         <label v-for="i in task.mischung" :key="i">
