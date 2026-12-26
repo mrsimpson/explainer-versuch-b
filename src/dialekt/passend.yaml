@@ -1,0 +1,167 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Wann passt Dialekt?
+description: Äußerungen auf dem Regler „Dialekt – Standardsprache“ einordnen und begründen, wann Dialekt passt.
+competencies: [dialekt]
+scope: |
+  Auf dem Regler „Dialekt – Standardsprache“ liegen Äußerungen in Stufen. Den Platz bestimmen Merkmale bei Lauten,
+  Wörtern und Grammatik. Die regionale Umgangssprache liegt dazwischen. Dialekt zeigt Herkunft und Nähe und passt im
+  vertrauten Gespräch. Sollen alle verstehen oder ist es förmlich, passt die Standardsprache.
+blocks:
+  - type: section
+    id: einstieg
+    title: Derselbe Satz, drei Klänge
+    blocks:
+      - type: table
+        caption: Ein Satz auf drei Stufen
+        header: [Stufe, Äußerung]
+        rowHeaders: true
+        rows:
+          - [Dialekt (Berlin), "Ick hab det nich jesehn."]
+          - [regionale Umgangssprache, "Ich hab das nich gesehn."]
+          - [Standardsprache, "Ich habe das nicht gesehen."]
+  - type: section
+    id: erklaerung
+    title: Was Dialekt leistet
+    blocks:
+      - type: text
+        text: |
+          Ein Dialekt zeigt **Herkunft** und schafft **Nähe**. Wer mit der Familie oder mit Freunden Dialekt spricht,
+          gehört dazu. In einem Vortrag oder einer Bewerbung sollen alle dich verstehen: Dann passt die
+          Standardsprache.
+      - type: text
+        text: |
+          Auf dem Regler zählen die Merkmale: Je mehr Laute, Wörter und Regeln aus der Region vorkommen, desto weiter
+          liegt die Äußerung beim Dialekt.
+  - type: section
+    id: uebung
+    title: Übung
+    blocks:
+      - type: vue-component
+        id: regler-einordnen
+        component: Regler
+        props:
+          modus: einordnen
+          links: Dialekt
+          rechts: Standardsprache
+          tasks:
+            - text: Ick hab det nich jesehn.
+              stufen: [1]
+              merkmale: [Laut anders als in der Standardsprache, Wort aus der Region, Grammatik aus der Region]
+              zeigt: [0]
+              hinweis: Vergleiche jedes Wort mit dem Standardsatz „Ich habe das nicht gesehen“.
+            - text: Der Paul holt noch Semmeln.
+              stufen: [2, 3]
+              merkmale: [Laut anders als in der Standardsprache, Wort aus der Region, Grammatik aus der Region]
+              zeigt: [1, 2]
+              hinweis: Schau auf den Namen und auf das Gebäck.
+            - text: Ich habe das nicht gesehen.
+              stufen: [5]
+              merkmale: [Laut anders als in der Standardsprache, Wort aus der Region, Grammatik aus der Region]
+              zeigt: []
+              hinweis: Weicht irgendetwas von der Standardsprache ab?
+            - text: Ik will Water.
+              stufen: [1]
+              merkmale: [Laut anders als in der Standardsprache, Wort aus der Region, Grammatik aus der Region]
+              zeigt: [0]
+              hinweis: Sprich die Wörter nach und vergleiche die Laute.
+            - text: Ich nehme eine Schrippe.
+              stufen: [3, 4]
+              merkmale: [Laut anders als in der Standardsprache, Wort aus der Region, Grammatik aus der Region]
+              zeigt: [1]
+              hinweis: Ein einziges Wort zeigt die Region. Der Rest klingt wie überall.
+            - text: Die Anna ist schon da.
+              stufen: [3, 4]
+              merkmale: [Laut anders als in der Standardsprache, Wort aus der Region, Grammatik aus der Region]
+              zeigt: [2]
+              hinweis: Was steht vor dem Namen?
+        examples:
+          accepted: [{ seed: 1, answer: { stufe: 1, merkmale: [0] } }]
+          rejected:
+            - { seed: 1, answer: { stufe: 5, merkmale: [0] } }
+            - { seed: 1, answer: { stufe: 1, merkmale: [1] } }
+      - type: vue-component
+        id: regler-fassung
+        component: Regler
+        props:
+          modus: fassung
+          links: Dialekt
+          rechts: Standardsprache
+          tasks:
+            - text: "Botschaft: Du hast etwas nicht gesehen."
+              ziel: 1
+              fassungen: ["Ick hab det nich jesehn.", "Ich hab das nich gesehn.", "Ich habe das nicht gesehen."]
+              hinweis: Gesucht ist die Fassung mit den meisten Lauten aus der Region.
+            - text: "Botschaft: Du fragst, was das ist."
+              ziel: 5
+              fassungen: ["Was ist das?", "Wat is det?", "Was isn das?"]
+              hinweis: Gesucht ist die Fassung, die man so schreiben und überall verstehen würde.
+            - text: "Botschaft: Du holst Gebäck."
+              ziel: 3
+              fassungen:
+                [
+                  "Ich hol noch schnell Semmeln.",
+                  "Ich hole noch schnell Brötchen.",
+                  "Ick hol noch Schrippen, det dauert nich lange.",
+                ]
+              hinweis: In der Mitte klingt die Region mit, der Satz ist aber weit verständlich.
+        examples:
+          accepted: [{ answer: { fassung: 0 } }]
+          rejected: [{ answer: { fassung: 2 } }]
+      - type: vue-component
+        id: regler-reihe
+        component: Regler
+        props:
+          modus: reihe
+          links: Dialekt
+          rechts: Standardsprache
+          tasks:
+            - reihe: ["Ik will Water.", "Ich will 'n Wasser.", "Ich möchte bitte ein Wasser."]
+              hinweis: Lies jede Äußerung laut. Welche weicht am weitesten von der Standardsprache ab?
+            - reihe: ["Ick jeh jetzt nach Haus.", "Ich geh jetzt nach Haus.", "Ich gehe jetzt nach Hause."]
+              hinweis: Achte auf die Anfangslaute und auf verschluckte Endungen.
+        examples:
+          accepted: [{ answer: { reihe: [0, 1, 2] } }]
+          rejected: [{ answer: { reihe: [2, 1, 0] } }]
+      - type: single-choice
+        id: wann-dialekt
+        text: Wann passt Dialekt am besten?
+        options:
+          - text: wenn du mit deiner Großmutter am Küchentisch erzählst
+            correct: true
+            info: Vertraute Menschen, Nähe und dieselbe Region passen zusammen.
+          - text: in einer Bewerbung an eine Firma
+            correct: false
+            info: Eine Bewerbung ist förmlich und soll überall verständlich sein.
+          - text: in einer Durchsage für Reisende aus vielen Ländern
+            correct: false
+            info: Hier müssen alle jedes Wort verstehen.
+          - text: in der schriftlichen Klassenarbeit
+            correct: false
+            info: Aufsätze verlangen die Standardsprache.
+        explanation: Dialekt passt, wo Nähe zählt und alle ihn verstehen.
+      - type: true-false
+        id: dialekt-nie-schriftlich
+        text: Ein Dialektwort in einer Nachricht an Freunde ist ein Fehler.
+        answer: false
+        explanation: Unter Freunden, die es verstehen, passt es. Es zeigt, dass ihr euch nahe seid.
+  - type: section
+    id: schreiben
+    title: Antworte
+    blocks:
+      - type: open-task
+        id: dialekt-ist-falsch
+        task: |
+          Ein Mitschüler sagt: „Dialekt ist doch nur falsches Deutsch.“ Antworte ihm in vier bis sechs Sätzen.
+        points:
+          - text: Du nennst ein Merkmal eines Dialekts mit der Form der Standardsprache daneben.
+            source: /dialekt/merkmale/#erklaerung
+          - text: Du sagst, dass ein Dialekt eigene Regeln hat und kein Fehler ist.
+            source: /dialekt/merkmale/#erklaerung
+          - text: Du erklärst, was Dialekt leistet, etwa Herkunft zeigen und Nähe schaffen.
+            source: /dialekt/passend/#erklaerung
+          - text: Du nennst eine Situation, in der Standardsprache besser passt, und sagst warum.
+            source: /dialekt/passend/#erklaerung
+        solution: |
+          Dialekt ist kein falsches Deutsch. Er hat eigene Regeln. Im Norden sagt man zum Beispiel „Water“ für
+          „Wasser“. Dialekt zeigt, woher jemand kommt, und schafft Nähe, etwa in der Familie. In einer Bewerbung nimmst
+          du besser die Standardsprache, weil alle sie verstehen und sie förmlich wirkt.

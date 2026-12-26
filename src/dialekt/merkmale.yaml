@@ -1,0 +1,152 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Woran erkennst du Dialekt?
+description: Merkmale eines Dialekts bei Wörtern, Lauten und Grammatik beschreiben und mit der Standardsprache vergleichen.
+competencies: [dialekt]
+scope: |
+  Ein Dialekt ist die Sprache einer Region. Er unterscheidet sich von der Standardsprache bei Wörtern (Brötchen heißt in
+  Bayern und Österreich Semmel, in Berlin Schrippe, in Schwaben und Baden Weckle, in Hamburg Rundstück), bei Lauten
+  (niederdeutsch maken, Water, Appel statt machen, Wasser, Apfel; berlinisch ick, det, wat) und in der Grammatik
+  (im Süden Artikel vor Vornamen: der Paul). Zwischen Dialekt und Standardsprache liegt die regionale Umgangssprache.
+  Ein Dialekt ist kein falsches Deutsch.
+blocks:
+  - type: section
+    id: einstieg
+    title: Ein Gebäck, viele Namen
+    blocks:
+      - type: text
+        text: |
+          Du willst beim Bäcker ein Brötchen. In München fragst du nach einer **Semmel**, in Berlin nach einer
+          **Schrippe**, in Stuttgart nach einem **Weckle**. In Hamburg kennt man das **Rundstück**. Gleiche Backware,
+          vier Namen.
+  - type: section
+    id: erklaerung
+    title: Drei Arten von Merkmalen
+    blocks:
+      - type: table
+        caption: Woran du einen Dialekt erkennst
+        header: [Merkmal, Beispiele]
+        rowHeaders: true
+        rows:
+          - [Wort, "Semmel, Schrippe, Weckle, Rundstück für Brötchen"]
+          - [Laut, "im Norden *maken*, *Water*, *Appel* für machen, Wasser, Apfel; in Berlin *ick*, *det*, *wat*"]
+          - [Grammatik, "von der Mitte nach Süden: Artikel vor Vornamen, *der Paul*"]
+      - type: definition
+        term: Dialekt
+        explanation: Die Sprache einer Region mit eigenen Wörtern, Lauten und Regeln. Er ist kein fehlerhaftes Deutsch.
+      - type: text
+        text: |
+          Zwischen Dialekt und Standardsprache liegt die **regionale Umgangssprache**: Sie klingt nach der Region, ist
+          aber weit verständlich.
+  - type: section
+    id: uebung
+    title: Übung
+    blocks:
+      - type: matching
+        id: brotnamen
+        text: Wo sagt man so für Brötchen?
+        explanation: Die Grenzen zwischen den Wörtern sind fließend. Gemeint ist das Gebiet, in dem das Wort üblich ist.
+        pairs:
+          - { left: Semmel, right: Bayern und Österreich }
+          - { left: Schrippe, right: Berlin }
+          - { left: Weckle, right: Schwaben und Baden }
+          - { left: Rundstück, right: Hamburg }
+      - type: categorization
+        id: merkmalart
+        text: Welche Art von Merkmal ist das?
+        explanation: Wörter, Laute und Grammatik kannst du einzeln prüfen.
+        criterion: Art des Merkmals
+        categories: [Wort, Laut, Grammatik]
+        items:
+          - {
+              text: "Schrippe statt Brötchen",
+              category: Wort,
+              hint: Ist der Klang verschoben oder etwas anderes ausgetauscht?,
+              reason: Hier steht ein anderes Wort.,
+            }
+          - {
+              text: "maken statt machen",
+              category: Laut,
+              hint: Ändert sich nur ein Klang?,
+              reason: Nur ein Laut ist anders.,
+            }
+          - {
+              text: "der Paul statt Paul",
+              category: Grammatik,
+              hint: Kommt etwas dazu?,
+              reason: "Ein Artikel kommt dazu, eine Regel im Satzbau.",
+            }
+          - {
+              text: "Appel statt Apfel",
+              category: Laut,
+              hint: Vergleiche die Buchstaben in der Mitte.,
+              reason: Nur ein Laut ist anders.,
+            }
+          - {
+              text: "Weckle statt Brötchen",
+              category: Wort,
+              hint: Sehen die beiden sich ähnlich?,
+              reason: Ein anderes Wort für dieselbe Sache.,
+            }
+      - type: single-choice
+        id: paul-semmel
+        text: "Jemand sagt: „Der Paul holt Semmeln.“ Woher stammt die Person am ehesten?"
+        options:
+          - text: aus Bayern oder Österreich
+            correct: true
+            info: Semmel und der Artikel vor dem Namen passen beide dorthin.
+          - text: aus Hamburg
+            correct: false
+            info: Dort sagt man nicht Semmel, und der Artikel vor Namen ist im Norden unüblich.
+          - text: aus Berlin
+            correct: false
+            info: In Berlin heißt das Gebäck Schrippe.
+          - text: aus Schwaben
+            correct: false
+            info: Dort heißt es Weckle.
+        explanation: Zwei Merkmale zusammen sagen mehr als eines.
+      - type: multiple-choice
+        id: dialekt-aussagen
+        text: Welche Aussagen stimmen?
+        options:
+          - text: Ein Dialekt hat eigene Regeln.
+            correct: true
+            info: Auch Dialekte sind geregelt, nur anders.
+          - text: Ein Dialekt zeigt oft, woher jemand kommt.
+            correct: true
+            info: Wörter und Laute verraten die Region.
+          - text: Dialekt ist Standarddeutsch mit Fehlern.
+            correct: false
+            info: Er hat eigene Wörter und Regeln.
+          - text: Jedes Wort eines Dialekts ist woanders unverständlich.
+            correct: false
+            info: Viele Wörter und Sätze versteht man auch anderswo.
+        explanation: Dialekt ist eine eigene Form der Sprache, keine schlechtere.
+      - type: vue-component
+        id: netz-broetchen
+        component: Wortnetz
+        props:
+          modus: verbindungen
+          arten: [Synonym, Oberbegriff, Unterbegriff, Wortfamilie]
+          proben:
+            - "Probe: Kann das Wort im Satz „Brötchen“ ersetzen, ohne dass sich der Sinn ändert?"
+            - "Probe: Stimmt der Satz „Ein Brötchen ist ein …“?"
+            - "Probe: Stimmt der Satz „Ein … ist ein Brötchen“?"
+            - "Probe: Steckt derselbe Wortstamm darin?"
+          tasks:
+            - wort: Brötchen
+              satz: Ich hole noch ein Brötchen.
+              kandidaten:
+                - { wort: Schrippe, art: Synonym }
+                - { wort: Gebäck, art: Oberbegriff }
+                - { wort: Mohnbrötchen, art: Unterbegriff }
+                - { wort: Brot, art: Wortfamilie }
+            - wort: Brötchen
+              satz: Zum Frühstück gibt es Brötchen.
+              kandidaten:
+                - { wort: Semmel, art: Synonym }
+                - { wort: Backware, art: Oberbegriff }
+                - { wort: Rosinenbrötchen, art: Unterbegriff }
+                - { wort: Brotzeit, art: Wortfamilie }
+        examples:
+          accepted: [{ seed: 1, answer: { arten: [Synonym, Oberbegriff, Unterbegriff, Wortfamilie] } }]
+          rejected: [{ seed: 1, answer: { arten: [Oberbegriff, Synonym, Unterbegriff, Wortfamilie] } }]

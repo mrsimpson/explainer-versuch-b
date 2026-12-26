@@ -1,0 +1,15 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Das brauchst du hier
+description: "Kurz wiederholt: Alltags-, Standard- und Bildungssprache."
+recap: deutsch/standard-und-bildungssprache
+scope: |
+  Wiederholung: Alltagssprache spricht man im vertrauten Kreis. Standardsprache ist die Sprache, die überall verstanden
+  wird, etwa in Nachrichten und in Aufsätzen. Bildungssprache ist genau und sachlich, wie in Schulbüchern.
+blocks:
+  - type: text
+    text: |
+      **Standard- und Bildungssprache:** Kannst du Alltagssprache, Standardsprache und Bildungssprache unterscheiden?
+
+      Alltagssprache sprichst du mit Menschen, die du gut kennst. Die Standardsprache versteht man überall im
+      deutschsprachigen Raum. Die Bildungssprache ist genau und sachlich. Ein Dialekt misst sich an der
+      Standardsprache: Du erkennst ihn an den Abweichungen.
