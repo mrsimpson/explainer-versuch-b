@@ -39,6 +39,7 @@ blocks:
     blocks:
       - type: matching
         id: konjunktion-praeposition
+        hint: "Sagt das Wort eine Zeit, einen Grund oder einen Gegensatz?"
         text: Welche Präposition ersetzt die Konjunktion im Nominalstil?
         explanation: Die Konjunktion leitet den Nebensatz ein, die Präposition das Nomen.
         pairs:

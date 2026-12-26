@@ -78,6 +78,7 @@ blocks:
           rejected: [{ seed: 1, answer: { wert: neutral } }]
       - type: matching
         id: harmlos-direkt
+        hint: "Frage bei jedem Wort: Was passiert dabei wirklich?"
         text: Welches harmlose Wort steht für welche direkte Sache?
         explanation: Das harmlose Wort lässt das Unangenehme weg. Sag die Sache direkt, dann siehst du sie.
         pairs:

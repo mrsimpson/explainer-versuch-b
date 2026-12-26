@@ -165,6 +165,7 @@ blocks:
           rejected: [{ seed: 1, answer: { fassung: 1 } }]
       - type: true-false
         id: ich-botschaft
+        hint: "Schau auf die Wörter nach „weil“."
         text: "„Ich bin sauer, weil du immer alles versaust“ ist eine Ich-Botschaft ohne Angriff."
         answer: false
         explanation: "Sie beginnt mit „ich“, greift aber mit „immer alles versaust“ die Person an. Entscheidend ist, ob die Sache bleibt und die Person nicht abgewertet wird."

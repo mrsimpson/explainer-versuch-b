@@ -130,6 +130,7 @@ blocks:
         explanation: Ein Klischee ersetzt das Kennenlernen durch eine fertige Vorstellung.
       - type: matching
         id: muster-frage
+        hint: "Welche Frage zielt auf „alle“, welche auf den Namen, welche auf die Pointe?"
         text: Welche Prüffrage passt zum Muster?
         explanation: Jede Frage macht sichtbar, was der Satz behauptet, ohne es zu belegen.
         pairs:
@@ -138,6 +139,7 @@ blocks:
           - { left: Witz auf Kosten einer Gruppe, right: "Worüber soll man eigentlich lachen?" }
       - type: true-false
         id: nur-witz
+        hint: "Denk an die Person, über die gelacht wird."
         text: Ein abwertender Satz ist harmlos, wenn er als Witz gemeint ist.
         answer: false
         explanation: Auch ein Witz kann Menschen als minderwertig darstellen. Wer betroffen ist, hört die Abwertung.

@@ -141,6 +141,7 @@ blocks:
         explanation: Dialekt passt, wo Nähe zählt und alle ihn verstehen.
       - type: true-false
         id: dialekt-nie-schriftlich
+        hint: "Denk an die Situation: Wer liest die Nachricht?"
         text: Ein Dialektwort in einer Nachricht an Freunde ist ein Fehler.
         answer: false
         explanation: Unter Freunden, die es verstehen, passt es. Es zeigt, dass ihr euch nahe seid.

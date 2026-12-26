@@ -44,6 +44,7 @@ blocks:
     blocks:
       - type: matching
         id: verb-nomen
+        hint: "Sprich den Satz mit „die“ oder „der“ davor: Welches Nomen klingt nach dem Verb?"
         text: Welches Nomen gehört zum Verb?
         explanation: Im Nominalstil wird aus dem Verb ein Nomen. Beim Nomen hat es oft eine eigene Form.
         pairs:

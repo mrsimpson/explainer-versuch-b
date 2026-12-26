@@ -48,6 +48,7 @@ blocks:
     blocks:
       - type: matching
         id: alt-neu
+        hint: "Lies den Satz laut: Was würdest du heute sagen?"
         text: Was entspricht heute der alten Form?
         explanation: Die Formen links stehen so in alten Texten oder klingen altmodisch.
         pairs:
@@ -105,6 +106,7 @@ blocks:
         explanation: Die Form richtet sich nach der Situation. Das ist heute die Norm.
       - type: true-false
         id: dativ-immer-falsch
+        hint: "Denk an ein Gespräch unter Freunden und an einen Aufsatz."
         text: "„Wegen dem Regen“ ist in jeder Situation ein Fehler."
         answer: false
         explanation: In der Umgangssprache ist der Dativ üblich. In der Standardsprache erwartet man den Genitiv.

@@ -43,6 +43,7 @@ blocks:
     blocks:
       - type: matching
         id: brotnamen
+        hint: "Schau in die Tabelle auf dieser Seite: Liegt die Region im Norden, Süden oder Westen?"
         text: Wo sagt man so für Brötchen?
         explanation: Die Grenzen zwischen den Wörtern sind fließend. Gemeint ist das Gebiet, in dem das Wort üblich ist.
         pairs:
