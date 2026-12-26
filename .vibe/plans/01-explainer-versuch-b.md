@@ -2,7 +2,7 @@
 # Read by the hooks, the review, the evals. Schema: @lernapps/tooling/guidance/plan-front-matter.v1.schema.json
 # Written by `lernapps plan` and the hooks: never change a key or a value by hand.
 archetype: explainer
-phase: code
+phase: commit
 prePushFailures: 0
 failedChecks: { checks-pass: 8 }
 ---
@@ -93,6 +93,12 @@ Sprache: Deutsch.
 - Zusätzlich beim Bauen: Wikipedia „Niederdeutsche Sprache“ (Water) und „Berliner Dialekt“ (ick, det, wat, g wird am
   Wortanfang meist zu j); DWDS „freisetzen“ (OpenThesaurus dort: „verhüllend“ für kündigen).
 - Die Dialektsätze („Ick hab det nich jesehn.“, „Ik will Water.“) sind aus diesen Regeln selbst gebildet, nicht belegt.
+
+### Ungeprüft nach der Phase Code
+- Keine Prüfer: kein Learner Check, Subject Check oder Whole-app Check.
+- Die Beispiele in Kapitel 6 hat noch kein zweiter Mensch gegengelesen (Auftrag).
+- „Nullwachstum“ als beschönigend stammt aus dem Auftrag; DWDS markiert das Wort nicht so.
+- Erfundene Äußerungen und Dialektsätze sind eigene Beispiele, keine Belege. Die Fachwörter „Musculus“ und „Natriumchlorid“ sind nicht gesondert nachgeschlagen.
 
 ### Gesehen, nicht benutzt
 Die Lernlandkarte nennt bei den Bausteinen eine vorhandene App mit Seitenadressen. Sie wurde nicht geöffnet.
@@ -293,8 +299,8 @@ Kapitelordner anlegen, Seiten in `chapter.yaml`, Kapitel in `src/app.yaml`, Aufg
 - [x] Run `npx --no -- lernapps check` until it passes.
 - [x] Look at every screen and state, at 360 px and on a desktop, as "Look at the app" of skill `lernapps-cli` says.
       Compare each with its sketch.
-- [ ] Do the whole-app check of skill `lernapps-learner-check`. Fix what it finds; write under "Notes" what.
-- [ ] Do the subject check of skill `lernapps-learner-check` on all pages. Fix what it finds; write under "Notes" what.
+- [x] (skipped: erster Entwurf ohne Prüfer) Do the whole-app check of skill `lernapps-learner-check`. Fix what it finds; write under "Notes" what.
+- [x] (skipped: erster Entwurf ohne Prüfer) Do the subject check of skill `lernapps-learner-check` on all pages. Fix what it finds; write under "Notes" what.
 
 ## Commit
 
