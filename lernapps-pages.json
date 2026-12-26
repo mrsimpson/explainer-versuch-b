@@ -1,0 +1,129 @@
+{
+  "format": 1,
+  "strand": "deutsch/sprache",
+  "recapSkip": true,
+  "pages": [
+    {
+      "path": "wandel/brauchst-du/",
+      "title": "Das brauchst du hier",
+      "recap": [
+        "deutsch/erbwort-lehnwort-fremdwort",
+        "deutsch/bedeutungswandel"
+      ]
+    },
+    {
+      "path": "wandel/ursachen/",
+      "title": "Warum Sprache sich ändert",
+      "competencies": [
+        "sprachwandel"
+      ]
+    },
+    {
+      "path": "wandel/frueher-heute/",
+      "title": "Früher und heute",
+      "competencies": [
+        "sprachwandel"
+      ]
+    },
+    {
+      "path": "dialekt/brauchst-du/",
+      "title": "Das brauchst du hier",
+      "recap": "deutsch/standard-und-bildungssprache"
+    },
+    {
+      "path": "dialekt/merkmale/",
+      "title": "Woran erkennst du Dialekt?",
+      "competencies": [
+        "dialekt"
+      ]
+    },
+    {
+      "path": "dialekt/passend/",
+      "title": "Wann passt Dialekt?",
+      "competencies": [
+        "dialekt"
+      ]
+    },
+    {
+      "path": "stil/brauchst-du/",
+      "title": "Das brauchst du hier",
+      "recap": "deutsch/nominalisierung-grossschreiben"
+    },
+    {
+      "path": "stil/erkennen/",
+      "title": "Verb oder Nomen trägt die Handlung?",
+      "competencies": [
+        "nominalstil-und-verbalstil"
+      ]
+    },
+    {
+      "path": "stil/umformen/",
+      "title": "Sätze umformen",
+      "competencies": [
+        "nominalstil-und-verbalstil"
+      ]
+    },
+    {
+      "path": "stil/fachsprache/",
+      "title": "Fachsprache",
+      "competencies": [
+        "fachsprache"
+      ]
+    },
+    {
+      "path": "ebenen/brauchst-du/",
+      "title": "Das brauchst du hier",
+      "recap": "deutsch/kommunikationsmodell"
+    },
+    {
+      "path": "ebenen/trennen/",
+      "title": "Zwei Ebenen trennen",
+      "competencies": [
+        "sach-und-beziehungsebene"
+      ]
+    },
+    {
+      "path": "ebenen/streit/",
+      "title": "Wenn es zum Streit kommt",
+      "competencies": [
+        "sach-und-beziehungsebene"
+      ]
+    },
+    {
+      "path": "beeinflussen/brauchst-du/",
+      "title": "Das brauchst du hier",
+      "recap": [
+        "deutsch/nachricht-und-kommentar",
+        "deutsch/rhetorische-figuren"
+      ]
+    },
+    {
+      "path": "beeinflussen/woerter/",
+      "title": "Wörter, die lenken",
+      "competencies": [
+        "manipulation-durch-sprache"
+      ]
+    },
+    {
+      "path": "beeinflussen/saetze/",
+      "title": "Sätze, die lenken",
+      "competencies": [
+        "manipulation-durch-sprache"
+      ]
+    },
+    {
+      "path": "abwertung/muster/",
+      "title": "Muster, die abwerten",
+      "competencies": [
+        "diskriminierende-sprache"
+      ]
+    },
+    {
+      "path": "abwertung/vermeiden/",
+      "title": "Sachlich sagen",
+      "competencies": [
+        "diskriminierende-sprache"
+      ]
+    }
+  ]
+}
