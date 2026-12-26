@@ -7,6 +7,8 @@ export interface Kandidat {
   wort: string;
   /** The name of the connection, one of the props' arten. */
   art: string;
+  /** Other names that are right too, e.g. a compound is also of the same word family. */
+  auch?: string[] | undefined;
 }
 
 export interface Item {
@@ -22,6 +24,8 @@ export interface Item {
   nachbarn?: string[];
   /** steckbrief: the right value of the field. */
   wert?: string;
+  /** steckbrief: other values that are right too. */
+  auchWert?: string[] | undefined;
   /** steckbrief: shown after a wrong answer. */
   hinweis?: string;
 }
@@ -56,10 +60,13 @@ export function generate(seed: number, props: Props): Task {
   return { ...item, modus: props.modus, mischung: order(seed, item.kandidaten?.length ?? 0) };
 }
 
+const fits = (k: Kandidat, art: string | undefined) => art === k.art || (k.auch ?? []).includes(art ?? "");
+
 export function check(task: Task, answer: Answer): boolean {
-  if (task.modus === "steckbrief") return answer.wert === task.wert;
+  if (task.modus === "steckbrief")
+    return answer.wert === task.wert || (task.auchWert ?? []).includes(answer.wert ?? "");
   const list = task.kandidaten ?? [];
-  return answer.arten?.length === list.length && list.every((k, i) => answer.arten?.[i] === k.art);
+  return answer.arten?.length === list.length && list.every((k, i) => fits(k, answer.arten?.[i]));
 }
 
 export function solution(task: Task): Answer {
@@ -73,9 +80,9 @@ export function wrong(task: Task): Answer {
 }
 
 export function reason(task: Task, answer: Answer, props: Props, _lang?: string): string | undefined {
-  if (task.modus === "steckbrief") return answer.wert === task.wert ? undefined : task.hinweis;
+  if (task.modus === "steckbrief") return check(task, answer) ? undefined : task.hinweis;
   const list = task.kandidaten ?? [];
-  const i = list.findIndex((k, n) => answer.arten?.[n] !== k.art);
+  const i = list.findIndex((k, n) => !fits(k, answer.arten?.[n]));
   const candidate = list[i];
   if (!candidate) return undefined;
   const chosen = answer.arten?.[i] ?? "";

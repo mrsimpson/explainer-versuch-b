@@ -39,6 +39,7 @@ function choose(level: "sache" | "beziehung", index: number): void {
 <template>
   <div class="zwei-ebenen">
     <p>{{ task.situation }}</p>
+    <p>Wähle auf jeder Ebene den Satz, den die Äußerung wirklich zeigt. „Ich“ ist, wer spricht.</p>
     <p class="zwei-ebenen-satz">
       <strong>{{ task.speaker }}:</strong> „{{ task.utterance }}“
     </p>

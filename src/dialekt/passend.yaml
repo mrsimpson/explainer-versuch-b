@@ -30,8 +30,9 @@ blocks:
           Standardsprache.
       - type: text
         text: |
-          Auf dem Regler zählen die Merkmale: Je mehr Laute, Wörter und Regeln aus der Region vorkommen, desto weiter
-          liegt die Äußerung beim Dialekt.
+          Auf dem Regler steht links reiner Dialekt, rechts die Standardsprache, in der Mitte die regionale
+          Umgangssprache. Je mehr Laute, Wörter und Regeln aus der Region vorkommen, desto weiter links liegt die
+          Äußerung. Ob Berlinisch ein Dialekt oder eine Stadtsprache ist, sehen Fachleute verschieden.
   - type: section
     id: uebung
     title: Übung
@@ -50,7 +51,7 @@ blocks:
               zeigt: [0]
               hinweis: Vergleiche jedes Wort mit dem Standardsatz „Ich habe das nicht gesehen“.
             - text: Der Paul holt noch Semmeln.
-              stufen: [2, 3]
+              stufen: [2, 3, 4]
               merkmale: [Laut anders als in der Standardsprache, Wort aus der Region, Grammatik aus der Region]
               zeigt: [1, 2]
               hinweis: Schau auf den Namen und auf das Gebäck.
@@ -152,7 +153,8 @@ blocks:
       - type: open-task
         id: dialekt-ist-falsch
         task: |
-          Ein Mitschüler sagt: „Dialekt ist doch nur falsches Deutsch.“ Antworte ihm in vier bis sechs Sätzen.
+          Ein Mitschüler sagt: „Dialekt ist doch nur falsches Deutsch.“ Antworte ihm in vier bis sechs Sätzen. Nenne ein Merkmal
+          mit der Standardform daneben, sage, was Dialekt leistet, und wann Standardsprache besser passt.
         points:
           - text: Du nennst ein Merkmal eines Dialekts mit der Form der Standardsprache daneben.
             source: /dialekt/merkmale/#erklaerung

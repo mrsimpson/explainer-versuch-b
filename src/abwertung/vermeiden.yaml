@@ -84,8 +84,8 @@ blocks:
               hinweis: "Wie viele Menschen werden gemeint, und was wird über sie gesagt?"
             - reihe:
                 - Tom hat heute seine Hausaufgaben vergessen.
-                - Jungs vergessen eben alles. (Das ist ein Klischee.)
-                - Ihr Jungs seid zu dumm für jede Aufgabe.
+                - Ihr aus der 9c vergesst ja dauernd alles.
+                - Ihr aus der 9c seid zu dumm für jede Aufgabe.
               hinweis: "Welcher Satz beschreibt, welcher urteilt über alle?"
         examples:
           accepted: [{ seed: 1, answer: { reihe: [0, 1, 2] } }]
@@ -117,6 +117,23 @@ blocks:
         examples:
           accepted: [{ seed: 1, answer: { fassung: 0 } }]
           rejected: [{ seed: 1, answer: { fassung: 1 } }]
+      - type: single-choice
+        id: lob-mit-haken
+        text: "„Für eine Zorkianerin rechnet sie erstaunlich gut.“ Was steckt darin?"
+        options:
+          - text: Ein Lob, das nebenbei behauptet, Zorkianer könnten sonst nicht rechnen.
+            correct: true
+            info: "„Für eine …“ macht die Ausnahme zur Regel über die ganze Gruppe."
+          - text: Nur ein freundliches Lob ohne Aussage über andere.
+            correct: false
+            info: Das „für eine Zorkianerin“ vergleicht sie mit einer Erwartung an die Gruppe.
+          - text: Eine sachliche Beschreibung einer Leistung.
+            correct: false
+            info: "Sachlich wäre: Sie hat die Aufgabe richtig gelöst."
+          - text: Eine abwertende Bezeichnung für Zorkianer.
+            correct: false
+            info: Der Name ist neutral. Abwertend ist, was mitgemeint ist.
+        explanation: Auch ein nett klingender Satz kann eine ganze Gruppe abwerten.
   - type: section
     id: schreiben
     title: Formuliere selbst
@@ -136,3 +153,5 @@ blocks:
         solution: |
           „Ein Zorkianer hat mich heute Morgen nicht gegrüßt.“ Der Spruch sagt „alle“, gesehen habe ich aber nur eine
           Person an einem Morgen. Vielleicht hat sie mich auch nicht bemerkt.
+      - type: text
+        text: Das war das letzte Kapitel. Die Begriffe kannst du im Glossar nachschlagen.

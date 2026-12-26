@@ -137,7 +137,7 @@ blocks:
         points:
           - text: Du nennst das Anliegen ohne Frage, die eine Antwort vorgibt.
             source: /beeinflussen/saetze/#erklaerung
-          - text: Du nennst einen nachprüfbaren Grund.
+          - text: Du nennst einen Grund, den man beobachten oder nachzählen kann.
             source: /beeinflussen/saetze/#erklaerung
           - text: Du benennst zwei entfernte Mittel.
             source: /beeinflussen/saetze/#erklaerung

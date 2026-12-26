@@ -27,10 +27,17 @@ blocks:
         rowHeaders: true
         rows:
           - [Verb, "Nomen: *ausfallen* wird *Ausfall*"]
-          - [Subjekt, "Genitiv: *der Zug* wird *des Zuges*"]
-          - [Konjunktion, "Präposition: *weil* wird *wegen*, *nachdem* wird *nach*, *bevor* wird *vor*"]
+          - [
+              Subjekt,
+              "Genitiv: *der Zug* wird *des Zuges*. Mit Objekt wird das Objekt Genitiv: *die Organisation eines Busses durch die Schule*",
+            ]
+          - [
+              Konjunktion,
+              "Präposition: *weil* wird *wegen*, *nachdem* wird *nach*, *bevor* wird *vor*, *obwohl* wird *trotz*",
+            ]
       - type: text
         text: |
+          Eine Konjunktion wie *weil* leitet einen Nebensatz ein, eine Präposition wie *wegen* steht vor einem Nomen.
           Zurück geht es umgekehrt. Prüfe am Ende: Sagt der neue Satz dasselbe, mit derselben Zeit oder demselben
           Grund?
   - type: section
@@ -69,22 +76,22 @@ blocks:
               },
             ]
       - type: single-choice
-        id: genitiv
-        text: "Ergänze: „Nach dem Beginn ___ fing es an zu regnen.“ (das Konzert)"
+        id: fehler-finden
+        text: "Aus „Die Klasse organisiert die Fahrt“ wird „die Organisation der Klasse durch die Fahrt“. Was ist falsch?"
         options:
-          - text: des Konzerts
+          - text: Subjekt und Objekt sind vertauscht.
             correct: true
-            info: Das Subjekt steht jetzt im Genitiv.
-          - text: das Konzert
+            info: "Richtig wäre: die Organisation der Fahrt durch die Klasse."
+          - text: Im Nominalstil muss das Verb stehen bleiben.
             correct: false
-            info: Das ist der Nominativ. Nach „Beginn“ braucht es den Genitiv.
-          - text: dem Konzert
+            info: Aus dem Verb wird gerade ein Nomen.
+          - text: Im Nominalstil darf kein „durch“ stehen.
             correct: false
-            info: Das ist der Dativ. Er passt nicht nach „Beginn“.
-          - text: den Konzert
+            info: Mit „durch“ nennt man, wer handelt.
+          - text: Nichts, beide Sätze sagen dasselbe.
             correct: false
-            info: Diese Form passt zu keinem Fall des Wortes.
-        explanation: Aus dem Subjekt „das Konzert“ wird „des Konzerts“.
+            info: Jetzt organisiert angeblich die Fahrt etwas mit der Klasse.
+        explanation: Das Objekt wird zum Genitiv, das Subjekt folgt mit „durch“.
       - type: vue-component
         id: umformen-karten
         component: StilUmbau
@@ -114,7 +121,8 @@ blocks:
         id: aushang-umschreiben
         task: |
           Ein Aushang sagt: „Vor Beginn der Probe erfolgt das Aufstellen der Stühle durch die Klasse 9b.“ Schreibe ihn
-          für deine Mitschüler im Verbalstil. Nenne dann eine Stelle, an der der Nominalstil praktisch wäre.
+          für deine Mitschüler im Verbalstil. Nenne dann eine Stelle, an der der Nominalstil praktisch wäre, und sage,
+          warum er dort passt.
         points:
           - text: Du nennst die Klasse 9b als Handelnde mit einem Verb.
             source: /stil/umformen/#erklaerung

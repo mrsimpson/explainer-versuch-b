@@ -80,7 +80,7 @@ blocks:
       - type: multiple-choice
         id: schwerer-satz
         text: |
-          „Nach Erfolgen der Prüfung der Anmeldung der Teilnehmer erfolgt die Versendung der Bestätigung.“ Was stimmt?
+          „Nach erfolgter Prüfung der Anmeldung der Teilnehmer erfolgt die Versendung der Bestätigung.“ Was stimmt?
         options:
           - text: Der Satz ist kurz, aber schwer zu verstehen.
             correct: true

@@ -15,6 +15,7 @@ const props = defineProps<{
     stufen?: number[];
     merkmale?: string[];
     zeigt?: number[];
+    auch?: number[];
     ziel?: number;
     fassungen?: string[];
     reihe?: string[];

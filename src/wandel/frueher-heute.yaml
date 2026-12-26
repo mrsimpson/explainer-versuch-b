@@ -35,8 +35,9 @@ blocks:
           - [Satzbau, dessen Töchter waren alle schön, dessen Töchter alle schön waren]
       - type: text
         text: |
-          Bei „backte“ folgt ein starkes Verb der Mehrheit: Es bildet die Vergangenheit mit **-te**, ohne den Vokal zu
-          ändern. Die alte Form „buk“ klingt heute altmodisch.
+          Verbform und Satzbau gehören zur **Grammatik**. „backen“ war ein **starkes** Verb: Der Vokal wechselte (buk).
+          Heute bildet man die Vergangenheit meist **schwach** wie bei den meisten Verben, mit **-te** (backte). Das ist
+          Wandel der Norm.
       - type: text
         text: |
           Nach **wegen** steht in der Standardsprache der Genitiv: „wegen des Regens“. In der Umgangssprache hörst du oft
@@ -117,8 +118,8 @@ blocks:
       - type: open-task
         id: froschkoenig-vergleich
         task: |
-          Nenne drei Unterschiede zwischen diesem Satz und heutiger Sprache. Erkläre jeden: Was hat sich geändert, die
-          Schreibung, ein Wort oder die Grammatik?
+          Nenne drei Unterschiede zwischen diesem Satz und heutiger Sprache. Sage bei jedem, ob sich die Schreibung oder
+          ein Wort geändert hat, und wie man es heute schreibt oder sagt.
         material:
           - type: quote
             text: "„Ach, du bists, alter Wasserpatscher,“ sagte sie, „ich weine über meine goldene Kugel, die mir in den Brunnen hinab gefallen ist.“ „Sei still und weine nicht“, antwortete der Frosch, „ich kann wohl Rath schaffen, aber was gibst du mir, wenn ich dein Spielwerk wieder heraufhole“?"
@@ -128,11 +129,10 @@ blocks:
         points:
           - text: Du nennst drei Stellen aus diesem Text.
             source: /wandel/frueher-heute/#erklaerung
-          - text: Du sagst bei jeder Stelle, ob sich Schreibung, Wort oder Grammatik geändert haben.
+          - text: Du sagst bei jeder Stelle, ob sich Schreibung oder Wort geändert haben.
             source: /wandel/frueher-heute/#erklaerung
           - text: Du schreibst bei jeder Stelle, wie man es heute sagen oder schreiben würde.
             source: /wandel/frueher-heute/#erklaerung
         solution: |
-          „du bists“: heute „du bist es“, eine andere Schreibung mit Kürzung. „Rath“: heute „Rat“, die Schreibung hat
-          sich geändert. „Spielwerk“: heute „Spielzeug“, ein anderes Wort. „hinab gefallen“: heute „hinabgefallen“, die
-          Schreibung.
+          „Rath“: heute „Rat“, die Schreibung hat sich geändert. „Spielwerk“: heute „Spielzeug“, ein anderes Wort.
+          „hinab gefallen“: heute „hinabgefallen“, die Schreibung.

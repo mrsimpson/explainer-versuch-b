@@ -141,11 +141,11 @@ export function generate(seed: number, _props?: Props): Task {
   return { teile, mittel: MITTEL.filter(hat), stufen };
 }
 
-/** A suggestive question is also a rhetorical one in the wider sense, so either name counts for a question. */
+/** A suggestive question is also a rhetorical one in the wider sense: either name or both count for a question. */
 function passt(task: Task, answer: readonly Mittel[]): boolean {
   const norm = (list: readonly Mittel[]) =>
     [...new Set(list.map((m) => (isQuestion(m) ? "Frage" : m)))].sort().join("|");
-  return answer.filter(isQuestion).length <= 1 && norm(task.mittel) === norm(answer);
+  return norm(task.mittel) === norm(answer);
 }
 
 export function check(task: Task, answer: Answer): boolean {

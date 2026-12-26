@@ -33,7 +33,7 @@ blocks:
           - [neue Sache oder Technik, "Gab es die Sache vorher nicht? *Smartphone*"]
           - [Sprachökonomie, "Ist das Wort kürzer geworden? *Kita*, *Akku*"]
           - [digitale Kommunikation, "Braucht man es im Netz? *googeln*, *liken*"]
-          - [Wandel der Norm, "Gilt heute, was früher als falsch galt? Mehr auf der nächsten Seite."]
+          - [Wandel der Norm, "Gilt heute etwas anderes als richtig als früher? *backte* statt *buk*"]
       - type: note
         title: Merke
         blocks:
@@ -74,11 +74,17 @@ blocks:
             - wort: googeln
               herkunft: Aus dem Namen der Suchmaschine Google.
               wert: digitale Kommunikation
+              auchWert: [neue Sache oder Technik, Sprachkontakt]
               hinweis: Wo tut man das, und seit wann ist das möglich?
             - wort: simsen
               herkunft: Aus „SMS“, englisch für „Kurznachrichtendienst“.
               wert: digitale Kommunikation
+              auchWert: [neue Sache oder Technik, Sprachökonomie, Sprachkontakt]
               hinweis: Wo tut man das, und seit wann ist das möglich?
+            - wort: backte
+              herkunft: Früher hieß die Vergangenheit von „backen“ meist „buk“. Heute ist „backte“ üblich.
+              wert: Wandel der Norm
+              hinweis: Hier ändert sich nicht die Sache und nicht die Länge, sondern was als üblich und richtig gilt.
         examples:
           accepted: [{ seed: 1, answer: { wert: Sprachkontakt } }]
           rejected: [{ seed: 1, answer: { wert: Sprachökonomie } }]

@@ -34,3 +34,10 @@ test("both allowed stages count; features must match exactly", () => {
   expect(reason(task, { stufe: 2, merkmale: [] }, einordnen)).toContain("nicht alle");
   expect(reason(task, { stufe: 5, merkmale: [0] }, einordnen)).toContain("Stufe passt noch nicht");
 });
+
+test("a feature one can argue either way may be ticked or left out", () => {
+  const task = { ...generate(1, einordnen), auch: [2] };
+  expect(check(task, { stufe: 1, merkmale: [0] })).toBe(true);
+  expect(check(task, { stufe: 1, merkmale: [0, 2] })).toBe(true);
+  expect(check(task, { stufe: 1, merkmale: [2] })).toBe(false);
+});

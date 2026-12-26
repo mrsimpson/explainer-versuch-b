@@ -294,7 +294,10 @@ Kapitelordner anlegen, Seiten in `chapter.yaml`, Kapitel in `src/app.yaml`, Aufg
 - [x] Kapitel 4: Seite ebenen/streit.
 - [x] Kapitel 5 Beeinflussung: Wiederholungsseite, woerter, saetze.
 - [x] Kapitel 6 Abwertende Sprache: muster, vermeiden.
-<!-- tasks: pages (8 added): the other pages or screens, after the pattern -->
+- [ ] Learner Check der Musterseite ebenen/trennen durch einen eigenen Unteragenten; Befunde beheben.
+- [ ] Whole-app Check durch einen eigenen Unteragenten; Befunde beheben.
+- [ ] Subject Check aller Seiten durch einen eigenen Unteragenten; Befunde beheben, Befunde unter Notes festhalten.
+<!-- tasks: pages (11 added): the other pages or screens, after the pattern -->
 - [x] Update the content guide so that it describes the app as built (`app-content-matches`).
 - [x] Run `npx --no -- lernapps check` until it passes.
 - [x] Look at every screen and state, at 360 px and on a desktop, as "Look at the app" of skill `lernapps-cli` says.

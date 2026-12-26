@@ -37,13 +37,22 @@ blocks:
         text: |
           Zwischen Dialekt und Standardsprache liegt die **regionale Umgangssprache**: Sie klingt nach der Region, ist
           aber weit verständlich.
+      - type: table
+        caption: Vier Verbindungen zwischen Wörtern
+        header: [Verbindung, Frage]
+        rowHeaders: true
+        rows:
+          - [Synonym, "Bedeutet es dasselbe?"]
+          - [Oberbegriff, "Ist es die größere Gruppe?"]
+          - [Unterbegriff, "Ist es eine Sorte davon?"]
+          - [Wortfamilie, "Steckt derselbe Wortstamm darin?"]
   - type: section
     id: uebung
     title: Übung
     blocks:
       - type: matching
         id: brotnamen
-        hint: "Schau in die Tabelle auf dieser Seite: Liegt die Region im Norden, Süden oder Westen?"
+        hint: "Denk an die Städte aus dem ersten Abschnitt: München, Berlin, Stuttgart, Hamburg."
         text: Wo sagt man so für Brötchen?
         explanation: Die Grenzen zwischen den Wörtern sind fließend. Gemeint ist das Gebiet, in dem das Wort üblich ist.
         pairs:
@@ -139,14 +148,14 @@ blocks:
               kandidaten:
                 - { wort: Schrippe, art: Synonym }
                 - { wort: Gebäck, art: Oberbegriff }
-                - { wort: Mohnbrötchen, art: Unterbegriff }
+                - { wort: Mohnbrötchen, art: Unterbegriff, auch: [Wortfamilie] }
                 - { wort: Brot, art: Wortfamilie }
             - wort: Brötchen
               satz: Zum Frühstück gibt es Brötchen.
               kandidaten:
                 - { wort: Semmel, art: Synonym }
                 - { wort: Backware, art: Oberbegriff }
-                - { wort: Rosinenbrötchen, art: Unterbegriff }
+                - { wort: Rosinenbrötchen, art: Unterbegriff, auch: [Wortfamilie] }
                 - { wort: Brotzeit, art: Wortfamilie }
         examples:
           accepted: [{ seed: 1, answer: { arten: [Synonym, Oberbegriff, Unterbegriff, Wortfamilie] } }]

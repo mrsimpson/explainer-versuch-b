@@ -17,7 +17,7 @@ blocks:
         rowHeaders: true
         rows:
           - [Küche, "Ich koche Salzwasser, bis nur noch das Salz im Topf bleibt."]
-          - [Chemiebuch, "Die Natriumchloridlösung wird erhitzt, bis das Wasser vollständig verdampft ist."]
+          - [Chemiebuch, "Beim Erhitzen der Natriumchloridlösung erfolgt die vollständige Verdampfung des Wassers."]
   - type: section
     id: erklaerung
     title: Wortschatz und Satzbau
@@ -33,7 +33,16 @@ blocks:
         text: |
           Ein Fachwort ist **genauer festgelegt** als ein Alltagswort: *Natriumchlorid* meint genau einen Stoff,
           *Salz* auch andere. So verstehen sich Fachleute ohne Umschreiben. Andere müssen nachschlagen. Oft wandern
-          Fachsprache und Nominalstil gemeinsam nach rechts.
+          Fachsprache und Nominalstil auf ihren Reglern nach rechts.
+      - type: table
+        caption: Vier Verbindungen zwischen Wörtern
+        header: [Verbindung, Frage]
+        rowHeaders: true
+        rows:
+          - [Synonym, "Bedeutet es dasselbe?"]
+          - [Oberbegriff, "Ist es die größere Gruppe?"]
+          - [Unterbegriff, "Ist es eine Sorte davon?"]
+          - [Wortfamilie, "Steckt derselbe Wortstamm darin?"]
   - type: section
     id: uebung
     title: Übung
@@ -55,14 +64,14 @@ blocks:
               kandidaten:
                 - { wort: Zahnfäule, art: Synonym }
                 - { wort: Krankheit, art: Oberbegriff }
-                - { wort: Wurzelkaries, art: Unterbegriff }
+                - { wort: Wurzelkaries, art: Unterbegriff, auch: [Wortfamilie] }
                 - { wort: kariös, art: Wortfamilie }
             - wort: Muskel
-              satz: Beim Sport verletzte sich Mira einen Muskel am Bein.
+              satz: Beim Sport verletzte sich Tarek einen Muskel am Bein.
               kandidaten:
                 - { wort: Musculus, art: Synonym }
                 - { wort: Organ, art: Oberbegriff }
-                - { wort: Herzmuskel, art: Unterbegriff }
+                - { wort: Herzmuskel, art: Unterbegriff, auch: [Wortfamilie] }
                 - { wort: muskulös, art: Wortfamilie }
         examples:
           accepted: [{ seed: 1, answer: { arten: [Synonym, Oberbegriff, Unterbegriff, Wortfamilie] } }]
@@ -172,9 +181,9 @@ blocks:
         id: fachsatz-erklaeren
         task: |
           Erkläre diesen Satz einem Kind aus der fünften Klasse in Alltagssprache: „Die Natriumchloridlösung wird bis zum
-          vollständigen Verdampfen des Lösungsmittels erhitzt.“ Sage auch, was dabei ungenauer wird.
+          vollständigen Verdampfen des Lösungsmittels erhitzt.“ Sage darin mit einem Verb, wer etwas tut, und was dabei ungenauer wird.
         points:
-          - text: Du sagst mit einem Verb, wer etwas tut.
+          - text: Du sagst mit einem Verb, wer etwas tut; auch „man“ zählt.
             source: /stil/fachsprache/#erklaerung
           - text: Du ersetzt mindestens zwei Fachwörter durch Alltagswörter.
             source: /stil/fachsprache/#erklaerung
@@ -182,4 +191,4 @@ blocks:
             source: /stil/fachsprache/#erklaerung
         solution: |
           Man kocht Salzwasser so lange, bis das ganze Wasser weg ist. Dann bleibt das Salz übrig. Ungenauer wird, um
-          welches Salz es geht: „Natriumchlorid“ meint genau das Kochsalz-Mineral, „Salz“ kann vieles meinen.
+          welches Salz es geht: „Natriumchlorid“ meint genau den Stoff Kochsalz, „Salz“ kann vieles meinen.

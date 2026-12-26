@@ -26,6 +26,7 @@ const name = computed(() =>
       <span>{{ links }}</span>
       <span>{{ rechts }}</span>
     </div>
+    <p class="regler-hilfe">Ganz links: nur „{{ links }}“. Mitte: beides gemischt. Ganz rechts: nur „{{ rechts }}“.</p>
     <div class="regler-leiste">
       <label v-for="n in STUFEN" :key="n" :class="{ 'regler-gewaehlt': stufe === n }">
         <input
@@ -85,6 +86,12 @@ const name = computed(() =>
 .regler-leiste input {
   width: 1.5rem;
   height: 1.5rem;
+}
+
+.regler-hilfe {
+  margin: 0.25rem 0 0;
+  color: var(--page-muted);
+  font-size: 0.875rem;
 }
 
 .regler-wahl {

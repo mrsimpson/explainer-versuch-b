@@ -24,12 +24,14 @@ blocks:
     id: erklaerung
     title: Was ein Wort mitbringt
     blocks:
+      - type: text
+        text: "**Manipulieren** heißt: jemanden lenken, ohne dass er es merkt. Wörter können das."
       - type: table
         caption: Drei Arten, mit Wörtern zu lenken
         header: [Mittel, Beispiel und Wirkung]
         rowHeaders: true
         rows:
-          - [beschönigendes Wort, "*freisetzen* statt entlassen: Es klingt nach Freiheit."]
+          - [beschönigendes Wort, "*freisetzen* statt entlassen: Es klingt nach Freiheit. Es wertet auf."]
           - [abwertendes Wort, "*Gekritzel* statt Zeichnung: Es macht die Sache klein."]
           - [Schlagwort, "*Zukunft*, *Freiheit*, *Chaos*: Sie wecken Gefühle und sagen nichts Genaues."]
       - type: text

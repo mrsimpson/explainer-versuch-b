@@ -24,6 +24,9 @@ blocks:
     id: erklaerung
     title: Vier Muster
     blocks:
+      - type: definition
+        term: Diskriminierung
+        explanation: Menschen wegen einer Gruppe abwerten oder schlechter behandeln.
       - type: table
         caption: Muster mit Beispielen aus erfundenen Gruppen
         header: [Muster, Beispiel]
@@ -39,7 +42,7 @@ blocks:
           Eine Beschreibung nennt, was jemand getan hat. Ein Urteil sagt, wie jemand „ist“.
       - type: definition
         term: Klischee
-        explanation: Eine feste, vereinfachte Vorstellung über eine Gruppe. Sie trifft auf viele Einzelne nicht zu.
+        explanation: Eine fertige, vereinfachte Vorstellung über eine Gruppe, auch ohne „alle“. Sie trifft auf viele Einzelne nicht zu.
   - type: section
     id: uebung
     title: Übung
@@ -52,7 +55,7 @@ blocks:
         categories: [Verallgemeinerung, Bezeichnung, Witz]
         items:
           - {
-              text: "„Die Zorkianer sind alle faul.“",
+              text: "„Einer aus Zork kam zu spät. Die aus Zork sind alle so.“",
               category: Verallgemeinerung,
               hint: "Wie viele Personen sind gemeint?",
               reason: "„alle“ spricht über jeden Einzelnen.",
@@ -64,7 +67,7 @@ blocks:
               reason: "Der Name selbst wertet ab.",
             }
           - {
-              text: "„Wie viele Zorkianer braucht man für eine Glühbirne? Alle, weil keiner Lichtschalter versteht.“",
+              text: "„Kommt ein Zorkianer in die Bibliothek und fragt, wo man die Bücher anschaltet. Haha.“",
               category: Witz,
               hint: "Wozu dient der Satz?",
               reason: "Die Pointe lebt davon, die Gruppe als dumm darzustellen.",
@@ -85,27 +88,28 @@ blocks:
           tasks:
             - text: Bei der Mannschaft des FC Wolkenkuckucksheim kamen am Samstag drei Spieler zu spät.
               stufen: [1]
-              merkmale: [alle oder nie, abwertendes Wort, Urteil über das Wesen]
+              merkmale: ["Verallgemeinerung (alle, nie)", "abwertende Bezeichnung", "Urteil, wie jemand „ist“"]
               zeigt: []
               hinweis: "Gilt das wirklich für jeden einzelnen Menschen dieser Gruppe?"
             - text: Die aus der 9c sind alle Angeber.
               stufen: [4, 5]
-              merkmale: [alle oder nie, abwertendes Wort, Urteil über das Wesen]
-              zeigt: [0, 2]
+              merkmale: ["Verallgemeinerung (alle, nie)", "abwertende Bezeichnung", "Urteil, wie jemand „ist“"]
+              zeigt: [0, 1, 2]
               hinweis: "Gilt das wirklich für jeden einzelnen Menschen dieser Gruppe?"
             - text: Ihr Kuckuckshirne aus Wolkenkuckucksheim!
               stufen: [5]
-              merkmale: [alle oder nie, abwertendes Wort, Urteil über das Wesen]
+              merkmale: ["Verallgemeinerung (alle, nie)", "abwertende Bezeichnung", "Urteil, wie jemand „ist“"]
               zeigt: [1]
+              auch: [2]
               hinweis: "Wie werden die Menschen genannt?"
             - text: Zorkianer sind halt nicht so schlau, das weiß jeder.
               stufen: [4, 5]
-              merkmale: [alle oder nie, abwertendes Wort, Urteil über das Wesen]
+              merkmale: ["Verallgemeinerung (alle, nie)", "abwertende Bezeichnung", "Urteil, wie jemand „ist“"]
               zeigt: [0, 2]
               hinweis: "Gilt das wirklich für jeden einzelnen Menschen dieser Gruppe?"
             - text: Mira aus der 9c hat gestern zweimal ihre eigene Lösung gelobt.
               stufen: [1, 2]
-              merkmale: [alle oder nie, abwertendes Wort, Urteil über das Wesen]
+              merkmale: ["Verallgemeinerung (alle, nie)", "abwertende Bezeichnung", "Urteil, wie jemand „ist“"]
               zeigt: []
               hinweis: "Wird beschrieben, was passiert ist, oder wie jemand ist?"
         examples:
@@ -137,9 +141,21 @@ blocks:
           - { left: Verallgemeinerung, right: "Gilt das wirklich für jeden einzelnen Menschen?" }
           - { left: abwertende Bezeichnung, right: "Wie nennt die Gruppe sich selbst?" }
           - { left: Witz auf Kosten einer Gruppe, right: "Worüber soll man eigentlich lachen?" }
-      - type: true-false
+      - type: single-choice
         id: nur-witz
-        hint: "Denk an die Person, über die gelacht wird."
-        text: Ein abwertender Satz ist harmlos, wenn er als Witz gemeint ist.
-        answer: false
-        explanation: Auch ein Witz kann Menschen als minderwertig darstellen. Wer betroffen ist, hört die Abwertung.
+        text: |
+          Über den Zorkianer-Witz lachen alle in der Gruppe, auch die Zorkianerin Nia. Sie sagt nichts. Was folgt daraus?
+        options:
+          - text: Der Witz kann trotzdem abwerten, das Mitlachen zeigt nicht, wie Nia sich fühlt.
+            correct: true
+            info: Wer allein ist, lacht oft mit, um nicht noch mehr aufzufallen.
+          - text: Der Witz ist harmlos, weil Nia mitgelacht hat.
+            correct: false
+            info: Aus dem Mitlachen liest man keine Zustimmung.
+          - text: Der Witz ist harmlos, weil niemand widersprochen hat.
+            correct: false
+            info: Schweigen heißt nicht, dass etwas in Ordnung ist.
+          - text: Der Witz ist nur dann abwertend, wenn jemand ihn böse meint.
+            correct: false
+            info: Er stellt die Gruppe als dumm dar, egal wie er gemeint ist.
+        explanation: Entscheidend ist, was der Witz über die Gruppe sagt.

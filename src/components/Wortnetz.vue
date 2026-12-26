@@ -9,11 +9,12 @@ const props = defineProps<{
   tasks: {
     wort: string;
     satz?: string;
-    kandidaten?: { wort: string; art: string }[];
+    kandidaten?: { wort: string; art: string; auch?: string[] }[];
     herkunft?: string;
     zeit?: { wann: string; was: string }[];
     nachbarn?: string[];
     wert?: string;
+    auchWert?: string[];
     hinweis?: string;
   }[];
   arten?: string[];

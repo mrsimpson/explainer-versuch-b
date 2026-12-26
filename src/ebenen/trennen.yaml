@@ -21,16 +21,16 @@ blocks:
         licence: CC0-1.0
       - type: text
         text: |
-          Jonas ruft zurück: „Ja, ich mach es aus.“ Seine Schwester hätte gerufen: „Immer meckerst du an mir rum!“
-          Beide haben denselben Satz gehört. Warum streitet die eine und der andere nicht?
+          Jonas ruft zurück: „Ja, ich mach es aus.“ Seine Schwester ruft am nächsten Abend beim selben Satz:
+          „Immer meckerst du an mir rum!“ Warum streitet die eine und der andere nicht?
   - type: section
     id: erklaerung
     title: Zwei Ebenen in einem Satz
     blocks:
       - type: text
         text: |
-          Der Satz sagt zweierlei zugleich. Über die Sache sagt er: Im Bad brennt Licht. Über die beiden sagt er: Ich
-          ärgere mich, weil du nicht darauf achtest. Jonas antwortet auf die Sache, seine Schwester auf die Beziehung.
+          Der Satz sagt zweierlei zugleich. Auf der **Sachebene** sagt er: Im Bad brennt Licht. Auf der **Beziehungsebene**
+          sagt er durch „schon wieder“: Ich ärgere mich, weil du nicht darauf achtest. Jonas antwortet auf die Sache, seine Schwester auf die Beziehung.
       - type: table
         caption: Woran erkennst du die Beziehungsebene?
         header: [Signal, Beispiel]
@@ -45,7 +45,7 @@ blocks:
         explanation: Worüber gesprochen wird, also die Tatsache, die Frage oder die Bitte.
       - type: definition
         term: Beziehungsebene
-        explanation: Was eine Äußerung darüber zeigt, wie die sprechende Person zur anderen steht.
+        explanation: "Was eine Äußerung darüber zeigt, wie die sprechende Person zur anderen steht. Vier-Seiten-Modelle unterscheiden hier noch feiner."
   - type: section
     id: uebung
     title: Übung
@@ -62,60 +62,60 @@ blocks:
               utterance: Du hast schon wieder das Licht im Bad angelassen.
               sache:
                 - Im Bad brennt noch Licht.
-                - Strom ist in letzter Zeit teuer geworden.
-                - Die Lampe im Bad geht nicht mehr aus.
+                - Du achtest nie auf den Strom.
+                - Du hast wieder alles vergessen.
               beziehung:
                 - Ich ärgere mich, weil dir das öfter passiert.
-                - Ich sorge mich, dass du zu wenig schläfst.
-                - Ich freue mich, dass du im Bad warst.
+                - Ich sage dir das nur zur Information.
+                - Ich mache mir Sorgen um die Stromrechnung.
               signal: "„schon wieder“ heißt: Das passiert nicht zum ersten Mal."
             - situation: Gruppenarbeit, kurz vor der Abgabe.
               speaker: Cem
               utterance: Hast du deinen Teil etwa immer noch nicht fertig?
               sache:
                 - Dein Teil der Arbeit fehlt noch.
-                - Die Abgabe wurde verschoben.
-                - Dein Teil ist zu lang geworden.
+                - Du hast die Abgabe vergessen.
+                - Du hast nicht genug gearbeitet.
               beziehung:
                 - Ich halte dich für unzuverlässig.
-                - Ich biete dir in Ruhe meine Hilfe an.
-                - Ich bewundere, wie gründlich du arbeitest.
+                - Ich will nur wissen, wie weit du bist.
+                - Ich habe Angst vor der Note.
               signal: "„etwa immer noch nicht“ klingt, als hätte er nichts anderes von dir erwartet."
             - situation: Ihr wart um drei verabredet, du kommst zehn Minuten später.
               speaker: Mila
               utterance: Na, auch schon da?
               sache:
                 - Du bist später gekommen als abgemacht.
-                - Mila weiß nicht, ob du schon angekommen bist.
-                - Mila fragt, um wie viel Uhr ihr verabredet wart.
+                - Du hast die Verabredung vergessen.
+                - Du hast Mila absichtlich warten lassen.
               beziehung:
                 - Ich habe mich versetzt gefühlt und zeige das mit Spott.
-                - Ich staune, wie pünktlich du bist.
-                - Ich habe gar nicht bemerkt, dass du gefehlt hast.
+                - Ich freue mich einfach, dass du da bist.
+                - Ich frage nur, ob du angekommen bist.
               signal: "Die Frage braucht keine Antwort, und „auch schon“ klingt spöttisch."
             - situation: Nach dem Training. Die Trainerin lächelt und reicht Lea den Beutel.
               speaker: Trainerin
               utterance: Lea, könntest du bitte die Hütchen einsammeln?
               sache:
                 - Die Hütchen sollen eingesammelt werden.
-                - Lea hat die Hütchen verloren.
-                - Das Training beginnt gleich.
+                - Lea hat die Hütchen liegen gelassen.
+                - Die Trainerin hat keine Lust aufzuräumen.
               beziehung:
                 - Ich bitte dich freundlich und traue dir das zu.
-                - Ich will dich für einen Fehler bestrafen.
-                - Ich glaube nicht, dass du das schaffst.
+                - Ich mache dir höflich einen Vorwurf.
+                - Ich will dir zeigen, wer hier bestimmt.
               signal: Vorname, „bitte“, eine Bitte in Frageform und ein Lächeln.
             - situation: Beim Essen. Dein Bruder verdreht die Augen.
               speaker: Bruder
               utterance: Du immer mit deinem Handy!
               sache:
                 - Du schaust gerade auf dein Handy.
-                - Dein Handy ist neu.
-                - Der Akku deines Handys ist leer.
+                - Du hast mir nicht zugehört.
+                - Du bist süchtig nach deinem Handy.
               beziehung:
                 - Ich bin genervt, weil du mich nicht beachtest.
-                - Ich beneide dich freundlich um das Gerät.
-                - Ich möchte, dass du mir etwas erklärst.
+                - Ich will wissen, was du gerade liest.
+                - Ich mache mir Sorgen um deine Augen.
               signal: "„immer“ und das Augenverdrehen machen aus einem Moment eine Eigenschaft von dir."
         examples:
           accepted:
@@ -152,7 +152,7 @@ blocks:
             reason: Die förmliche Anrede zeigt Abstand oder Achtung.
           - text: ein tiefes Seufzen vor dem Satz
             category: Ton
-            hint: Das ist zu hören, aber kein Wort.
+            hint: "Frag dich: Nimmt man das mit den Augen oder mit den Ohren wahr?"
             reason: Seufzen gehört zum Klang der Äußerung.
       - type: single-choice
         id: bus-seufzen
@@ -194,5 +194,25 @@ blocks:
       - type: true-false
         id: ebene-ohne-worte
         text: Die Beziehungsebene kann sich auch ohne ein einziges Signalwort zeigen.
+        hint: "Denk an ein Seufzen oder ein Augenverdrehen."
         answer: true
         explanation: Ton, Gesicht und Körperhaltung tragen die Beziehungsebene mit, auch bei nüchternen Wörtern.
+  - type: section
+    id: schreiben
+    title: Zeige es selbst
+    blocks:
+      - type: open-task
+        id: tasse-zwei-ebenen
+        task: |
+          Ein Vater sagt laut und genervt zu seiner Tochter: „Deine Tasse steht immer noch hier.“ Schreibe auf, was der
+          Satz auf der Sachebene und was er auf der Beziehungsebene sagt, und nenne zwei Signale dafür.
+        points:
+          - text: Deine Sachebene nennt nur die Tasse und wo sie ist.
+            source: /ebenen/trennen/#erklaerung
+          - text: Deine Beziehungsebene sagt, wie der Vater gerade zur Tochter steht, etwa verärgert.
+            source: /ebenen/trennen/#erklaerung
+          - text: Du nennst zwei Signale, zum Beispiel „immer noch“ und den lauten, genervten Ton.
+            source: /ebenen/trennen/#erklaerung
+        solution: |
+          Sachebene: Die Tasse steht hier. Beziehungsebene: Ich bin genervt, weil du sie nicht wegräumst. Signale: die
+          Wörter „immer noch“ und der laute, genervte Ton.

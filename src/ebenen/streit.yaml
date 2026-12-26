@@ -29,6 +29,11 @@ blocks:
           **Der Sender** wählt, was er sagt: die Sache und, oft ohne es zu merken, ein Urteil über die andere Person.
           **Der Empfänger** entscheidet, worauf er antwortet. Nele hört vor allem das Urteil „auf dich ist kein
           Verlass“ und verteidigt sich. Die Sache bleibt liegen.
+      - type: definition
+        term: Ich-Botschaft
+        explanation: Du sagst, was du beobachtest, fühlst oder dir wünschst, ohne die andere Person zu bewerten.
+      - type: text
+        text: Beide Ebenen sind immer da. Der Regler zeigt, wie stark die Beziehungsebene hervortritt.
       - type: table
         caption: Angriff auf die Person, oder Sache mit Anliegen?
         header: [So eskaliert es, So bleibt die Sache]
@@ -47,7 +52,7 @@ blocks:
           links: Sachebene
           rechts: Beziehungsebene
           tasks:
-            - situation: Am Frühstückstisch.
+            - situation: Am Frühstückstisch, ruhig gesagt.
               text: Die Milch ist leer.
               stufen: [1, 2]
               merkmale: [Wörter wie „immer“ oder „schon wieder“, Urteil über die Person, Anrede oder Spott]
@@ -65,7 +70,7 @@ blocks:
               merkmale: [Wörter wie „immer“ oder „schon wieder“, Urteil über die Person, Anrede oder Spott]
               zeigt: [2]
               hinweis: "Was sagt der Satz über die Sache? Was sagt er darüber, wie die beiden zueinander stehen?"
-            - situation: Beim Kochen.
+            - situation: Beim Kochen, freundlich gesagt.
               text: Der Herd ist noch an, kannst du ihn ausmachen?
               stufen: [1, 2]
               merkmale: [Wörter wie „immer“ oder „schon wieder“, Urteil über die Person, Anrede oder Spott]
@@ -176,17 +181,17 @@ blocks:
       - type: open-task
         id: geschirr-umformulieren
         task: |
-          Ali sagt zu seiner Schwester: „Nie räumst du dein Geschirr weg, du bist so faul!“ Formuliere den Satz so um,
+          Ali sagt zu seiner Schwester: „Immer blockierst du das Bad, du denkst nur an dich!“ Formuliere den Satz so um,
           dass die Sache bleibt und die Beziehung nicht leidet. Erkläre dann, was du geändert hast.
         points:
-          - text: Dein Satz nennt die Sache, nämlich das Geschirr.
+          - text: Dein Satz nennt die Sache, nämlich das Bad.
             source: /ebenen/streit/#erklaerung
-          - text: Er enthält kein „nie“, „immer“ oder ein Urteil wie „faul“.
+          - text: Er enthält kein „immer“ und kein Urteil wie „du denkst nur an dich“.
             source: /ebenen/streit/#erklaerung
           - text: Er sagt ein Anliegen als Bitte oder Ich-Botschaft.
             source: /ebenen/streit/#erklaerung
           - text: Du erklärst mindestens eine Änderung.
             source: /ebenen/trennen/#erklaerung
         solution: |
-          „Dein Teller steht noch auf dem Tisch. Ich möchte jetzt dort lernen, räumst du ihn bitte weg?“ Geändert ist:
-          Aus „nie“ und „faul“ ist eine Beobachtung und eine Bitte geworden.
+          „Ich muss um halb acht ins Bad. Kannst du mir Bescheid sagen, wie lange du noch brauchst?“ Geändert ist: Aus
+          „immer“ und „du denkst nur an dich“ sind eine Beobachtung und eine Bitte geworden.

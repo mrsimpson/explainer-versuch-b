@@ -15,6 +15,8 @@ export interface Item {
   merkmale?: string[];
   /** einordnen: the places in merkmale of the features the utterance shows. */
   zeigt?: number[];
+  /** einordnen: features that may be ticked or left out, because one can argue either way. */
+  auch?: number[] | undefined;
   /** fassung: the stage asked for. */
   ziel?: number;
   /** fassung: the versions, the fitting one first. */
@@ -65,7 +67,8 @@ export function check(task: Task, answer: Answer): boolean {
       Array.from({ length: task.reihe?.length ?? 0 }, (_, i) => i),
     );
   return (
-    (task.stufen ?? []).includes(answer.stufe ?? 0) && same(sorted(answer.merkmale ?? []), sorted(task.zeigt ?? []))
+    (task.stufen ?? []).includes(answer.stufe ?? 0) &&
+    same(sorted((answer.merkmale ?? []).filter((i) => !(task.auch ?? []).includes(i))), sorted(task.zeigt ?? []))
   );
 }
 
@@ -87,7 +90,7 @@ export function reason(task: Task, answer: Answer, _props: Props, _lang?: string
   const chosen = answer.merkmale ?? [];
   const shows = task.zeigt ?? [];
   const parts: string[] = [];
-  const extra = chosen.find((i) => !shows.includes(i));
+  const extra = chosen.find((i) => !shows.includes(i) && !(task.auch ?? []).includes(i));
   if (extra !== undefined) parts.push(`„${task.merkmale?.[extra] ?? ""}“ kannst du an dieser Äußerung nicht zeigen.`);
   else if (shows.some((i) => !chosen.includes(i))) parts.push("Du hast noch nicht alle Merkmale gefunden.");
   if (!(task.stufen ?? []).includes(answer.stufe ?? 0))
