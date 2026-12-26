@@ -45,7 +45,7 @@ blocks:
         explanation: Worüber gesprochen wird, also die Tatsache, die Frage oder die Bitte.
       - type: definition
         term: Beziehungsebene
-        explanation: "Was eine Äußerung darüber zeigt, wie die sprechende Person zur anderen steht. Vier-Seiten-Modelle unterscheiden hier noch feiner."
+        explanation: "Was eine Äußerung darüber zeigt, wie die sprechende Person zur anderen steht. Manche Modelle trennen das noch genauer."
   - type: section
     id: uebung
     title: Übung
@@ -115,7 +115,7 @@ blocks:
               beziehung:
                 - Ich bin genervt, weil du mich nicht beachtest.
                 - Ich will wissen, was du gerade liest.
-                - Ich mache mir Sorgen um deine Augen.
+                - Ich finde, du bist zu oft online.
               signal: "„immer“ und das Augenverdrehen machen aus einem Moment eine Eigenschaft von dir."
         examples:
           accepted:
@@ -152,7 +152,7 @@ blocks:
             reason: Die förmliche Anrede zeigt Abstand oder Achtung.
           - text: ein tiefes Seufzen vor dem Satz
             category: Ton
-            hint: "Frag dich: Nimmt man das mit den Augen oder mit den Ohren wahr?"
+            hint: "Frag dich: Ist es ein bestimmtes Wort, oder geht es darum, wie etwas klingt?"
             reason: Seufzen gehört zum Klang der Äußerung.
       - type: single-choice
         id: bus-seufzen
@@ -181,10 +181,10 @@ blocks:
           - text: Die Sache bleibt gleich, ob jemand freundlich oder gereizt spricht.
             correct: true
             info: In beiden Fällen geht es darum, dass das Fenster offen ist.
-          - text: Wie die beiden zueinander stehen, lässt sich so nicht sicher sagen.
+          - text: Wie die sprechende Person zur angesprochenen steht, lässt sich so nicht sicher sagen.
             correct: true
             info: Dafür fehlen Ton, Körpersprache und Vorgeschichte.
-          - text: Der Satz hat keine Beziehungsebene, weil kein Signalwort darin steht.
+          - text: Der Satz hat keine Beziehungsebene, weil kein Wort wie „schon wieder“ darin steht.
             correct: false
             info: Sobald ihn jemand zu jemandem sagt, kommt die Beziehung mit, etwa durch den Ton.
           - text: Auf der Sachebene bedeutet der Satz, dass du das Fenster schließen sollst.
@@ -204,15 +204,14 @@ blocks:
       - type: open-task
         id: tasse-zwei-ebenen
         task: |
-          Ein Vater sagt laut und genervt zu seiner Tochter: „Deine Tasse steht immer noch hier.“ Schreibe auf, was der
+          Ein Vater verschränkt die Arme und sagt zu seiner Tochter: „Deine Tasse steht immer noch hier.“ Schreibe auf, was der
           Satz auf der Sachebene und was er auf der Beziehungsebene sagt, und nenne zwei Signale dafür.
         points:
-          - text: Deine Sachebene nennt nur die Tasse und wo sie ist.
+          - text: Deine Sachebene nennt die Tasse und wo sie steht, ohne Gefühle und ohne Vorwurf.
             source: /ebenen/trennen/#erklaerung
-          - text: Deine Beziehungsebene sagt, wie der Vater gerade zur Tochter steht, etwa verärgert.
+          - text: Deine Beziehungsebene sagt, wie der Vater gerade zur Tochter steht, zum Beispiel verärgert.
             source: /ebenen/trennen/#erklaerung
-          - text: Du nennst zwei Signale, zum Beispiel „immer noch“ und den lauten, genervten Ton.
+          - text: Du nennst zwei Signale aus der Szene, je eines aus den Wörtern und aus der Körpersprache.
             source: /ebenen/trennen/#erklaerung
         solution: |
-          Sachebene: Die Tasse steht hier. Beziehungsebene: Ich bin genervt, weil du sie nicht wegräumst. Signale: die
-          Wörter „immer noch“ und der laute, genervte Ton.
+          Sachebene: Die Tasse steht hier. Beziehungsebene: Ich bin genervt, weil du sie nicht wegräumst. Signale: die Wörter „immer noch“ und die verschränkten Arme.

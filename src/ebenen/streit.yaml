@@ -19,7 +19,7 @@ blocks:
           - [Emre, "Du hast schon wieder deinen Teil nicht fertig."]
           - [Nele, "Ach, und du bist immer perfekt, oder was?"]
       - type: text
-        text: Emre wollte über das Plakat sprechen. Warum redet Nele jetzt über Emre?
+        text: Emre ging es um das Plakat, an dem die Gruppe arbeitet. Warum redet Nele jetzt über Emre?
   - type: section
     id: erklaerung
     title: Sender und Empfänger

@@ -84,3 +84,7 @@ ohne Beleg wird es nicht verwendet. In eigenen Worten schreiben.
 - Tabellen auf 360 px ansehen: höchstens zwei Spalten, keine sehr langen Wörter in Beispielsätzen.
 - Ein Hinweis beim Sortieren darf den Namen einer Kategorie nicht enthalten.
 - Trennbare Verben als Ganzes anbieten („lud … ein“).
+- Jede Verbindungsart, jeder Begriff und jeder Prüfpunkt steht auf der Seite oder in der Aufgabe, bevor er verlangt wird.
+- Passt mehr als eine Antwort, sie annehmen: `auch` (Regler, Wortnetz-Verbindung), `auchWert` (Wortnetz-Steckbrief).
+- Falsche Antworten müssen glaubwürdig sein, nicht albern.
+- Erfundene Gruppen auch in Nebensätzen: keine „Jungs“ oder „Mädchen“ in Kapitel `abwertung`.

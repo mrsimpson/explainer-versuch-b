@@ -94,11 +94,50 @@ Sprache: Deutsch.
   Wortanfang meist zu j); DWDS „freisetzen“ (OpenThesaurus dort: „verhüllend“ für kündigen).
 - Die Dialektsätze („Ick hab det nich jesehn.“, „Ik will Water.“) sind aus diesen Regeln selbst gebildet, nicht belegt.
 
-### Ungeprüft nach der Phase Code
-- Keine Prüfer: kein Learner Check, Subject Check oder Whole-app Check.
-- Die Beispiele in Kapitel 6 hat noch kein zweiter Mensch gegengelesen (Auftrag).
+### Prüfungen (zweite Stufe)
+Je ein eigener Unteragent, der die Seiten nicht geschrieben hat: Learner Check der Musterseite, Whole-app Check,
+Subject Check aller Seiten, und nach den Änderungen an gemeinsamen Komponenten noch einmal der Learner Check der
+Musterseite. Die drei Prüfaufgaben bleiben im Plan offen: `lernapps plan done` hakt nur Aufgaben der laufenden Phase ab,
+und der Plan steht schon in Commit.
+
+**Gefunden**
+- Learner Check (etwa 12 Befunde): keine offene Aufgabe, Fachwörter erst nach dem Text, unklare Anweisung bei den zwei
+  Ebenen, absurde falsche Antworten, Aufgaben ohne die Seite lösbar.
+- Fach (etwa 27): 4 sachliche Fehler (backte, Natriumchlorid, Genitiv beim Umformen, „Nach Erfolgen“), 4 strittige
+  Punkte, 6 zu Unrecht abgelehnte oder doppelt zuzuordnende Antworten, 13 Zeilen zu einfache Aufgaben. Etwa 54 % der
+  Übungen gehen über Wiedergeben hinaus, die Seiten werden nicht schwerer.
+- Ganze App (etwa 30): nicht eingeführte Begriffe (Verbindungsarten, Ich-Botschaft, starkes Verb, Stufen des Reglers,
+  obwohl–trotz, aufwertend), Widersprüche zwischen Tabelle und Aufgabe, Prüfpunkte, die die Aufgabe nicht verlangt.
+- Nachprüfung der Musterseite (etwa 10): Formulierungen, vorweggenommene Antwort in der offenen Aufgabe.
+
+**Geändert**
+- Komponenten, für alle Seiten: Regler erklärt links, Mitte, rechts und kennt Merkmale, die man so oder so sehen kann;
+  Wortnetz nimmt mehrere richtige Verbindungen und Ursachen an; WirkRegler nimmt beide Fragenamen an; ZweiEbenen hat
+  eine Anweisung und glaubwürdigere falsche Antworten.
+- Fachfehler alle berichtigt; Berlinisch, Vier-Seiten-Modell und Streit-Regler eingeordnet.
+- Begriffe vor der Übung eingeführt; offene Aufgabe auf der Musterseite; Prüfpunkte und Aufgabentexte angeglichen;
+  Kapitel 6 ohne echte Gruppen (die Sätze über „Jungs“ verstießen gegen den Auftrag), mit zwei neuen Fällen zum Urteilen;
+  eine Fehlersuche statt Genitiv-Lücke.
+
+**Nicht umgesetzt**
+- Linktexte „deutsch/…“ auf den Wiederholungsseiten, „Aufgabe Nr.“, „Bearbeite zuerst die Aufgabe“, fehlender
+  Weiter-Link auf der letzten Seite, Vergleichen nimmt jeden Text an: kommen aus der Laufzeit.
+- Erfundene Gruppen in Kapitel 6 wirken kindlich; Sortieren und Regler bleiben: Der Auftrag gibt beides vor.
+- Längere echte Texte, Daten deuten, steigende Schwierigkeit: neue Aufgabenformen und Quellen, für eine nächste Fassung.
+- Einige leichte Aufgaben (Verb–Nomen, Brötchennamen, Uni und Limo, „Wann passt …“, Stimmt/Stimmt nicht) und die
+  absichtlich falschen Sätze in StilUmbau: als Einstieg belassen.
+- Musterseite: Die Signale stehen in der Tabelle über der Sortieraufgabe, die erste Variante wiederholt das Beispiel,
+  Ton und Wort sind bei manchem Signal nicht scharf zu trennen, das Sender-Empfänger-Modell wird erst auf der nächsten
+  Seite aufgegriffen.
+- Keine Überleitungen zwischen den Seiten, keine durchgehenden Figuren (der Auftrag will keine Rahmengeschichte);
+  Glossar bleibt klein.
+
+### Weiter ungeprüft
+- Die Änderungen nach den Prüfungen haben die Prüfer nicht noch einmal gesehen, außer auf der Musterseite; deren letzte
+  kleine Korrekturen auch nicht.
+- Die Beispiele in Kapitel 6 hat noch kein zweiter Mensch gegengelesen (Auftrag); ein Unteragent ersetzt das nicht.
 - „Nullwachstum“ als beschönigend stammt aus dem Auftrag; DWDS markiert das Wort nicht so.
-- Erfundene Äußerungen und Dialektsätze sind eigene Beispiele, keine Belege. Die Fachwörter „Musculus“ und „Natriumchlorid“ sind nicht gesondert nachgeschlagen.
+- Erfundene Äußerungen und Dialektsätze sind eigene Beispiele, keine Belege.
 
 ### Gesehen, nicht benutzt
 Die Lernlandkarte nennt bei den Bausteinen eine vorhandene App mit Seitenadressen. Sie wurde nicht geöffnet.
