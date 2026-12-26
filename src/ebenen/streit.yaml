@@ -1,0 +1,191 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Wenn es zum Streit kommt
+description: Erklären, warum ein Gespräch gestört ist, und eine Äußerung so umformulieren, dass die Sache bleibt.
+competencies: [sach-und-beziehungsebene]
+scope: |
+  Ein Gespräch ist gestört, wenn eine Person auf der Sachebene spricht und die andere auf der Beziehungsebene hört,
+  oder wenn eine Äußerung die Beziehung angreift und die Sache darunter verschwindet. Eine Umformulierung hilft, wenn
+  sie die Sache nennt, das eigene Anliegen als Bitte oder Ich-Botschaft sagt und Wörter wie „immer“ und „schon wieder“
+  weglässt. Eine Ich-Botschaft garantiert nicht, dass der Streit endet.
+blocks:
+  - type: section
+    id: einstieg
+    title: Zwei Antworten auf einen Satz
+    blocks:
+      - type: table
+        caption: Eine Szene beim Gruppenprojekt
+        rowHeaders: true
+        rows:
+          - [Emre, "Du hast schon wieder deinen Teil nicht fertig."]
+          - [Nele, "Ach, und du bist immer perfekt, oder was?"]
+      - type: text
+        text: Emre wollte über das Plakat sprechen. Warum redet Nele jetzt über Emre?
+  - type: section
+    id: erklaerung
+    title: Sender und Empfänger
+    blocks:
+      - type: text
+        text: |
+          **Der Sender** wählt, was er sagt: die Sache und, oft ohne es zu merken, ein Urteil über die andere Person.
+          **Der Empfänger** entscheidet, worauf er antwortet. Nele hört vor allem das Urteil „auf dich ist kein
+          Verlass“ und verteidigt sich. Die Sache bleibt liegen.
+      - type: table
+        caption: Angriff auf die Person, oder Sache mit Anliegen?
+        header: [So eskaliert es, So bleibt die Sache]
+        rows:
+          - ["„Du bist immer zu spät.“", "„Der Bus fährt um 8. Ich möchte nicht rennen müssen.“"]
+          - ["„Du hörst nie zu.“", "„Ich habe den Termin eben gesagt. Schreib ihn dir bitte auf.“"]
+  - type: section
+    id: uebung
+    title: Übung
+    blocks:
+      - type: vue-component
+        id: regler-streit
+        component: Regler
+        props:
+          modus: einordnen
+          links: Sachebene
+          rechts: Beziehungsebene
+          tasks:
+            - situation: Am Frühstückstisch.
+              text: Die Milch ist leer.
+              stufen: [1, 2]
+              merkmale: [Wörter wie „immer“ oder „schon wieder“, Urteil über die Person, Anrede oder Spott]
+              zeigt: []
+              hinweis: "Was sagt der Satz über die Sache? Was sagt er darüber, wie die beiden zueinander stehen?"
+            - situation: Nach einer Woche Gruppenarbeit.
+              text: Du hast schon wieder nichts gemacht, typisch.
+              stufen: [4, 5]
+              merkmale: [Wörter wie „immer“ oder „schon wieder“, Urteil über die Person, Anrede oder Spott]
+              zeigt: [0, 1]
+              hinweis: "Was sagt der Satz über die Sache? Was sagt er darüber, wie die beiden zueinander stehen?"
+            - situation: Beim Sporttraining.
+              text: Na, Frau Weltmeisterin, auch schon da?
+              stufen: [5]
+              merkmale: [Wörter wie „immer“ oder „schon wieder“, Urteil über die Person, Anrede oder Spott]
+              zeigt: [2]
+              hinweis: "Was sagt der Satz über die Sache? Was sagt er darüber, wie die beiden zueinander stehen?"
+            - situation: Beim Kochen.
+              text: Der Herd ist noch an, kannst du ihn ausmachen?
+              stufen: [1, 2]
+              merkmale: [Wörter wie „immer“ oder „schon wieder“, Urteil über die Person, Anrede oder Spott]
+              zeigt: []
+              hinweis: "Was sagt der Satz über die Sache? Was sagt er darüber, wie die beiden zueinander stehen?"
+            - situation: Unter Geschwistern.
+              text: Nie räumst du dein Geschirr weg.
+              stufen: [4, 5]
+              merkmale: [Wörter wie „immer“ oder „schon wieder“, Urteil über die Person, Anrede oder Spott]
+              zeigt: [0, 1]
+              hinweis: "Was sagt der Satz über die Sache? Was sagt er darüber, wie die beiden zueinander stehen?"
+        examples:
+          accepted: [{ seed: 1, answer: { stufe: 1, merkmale: [] } }]
+          rejected: [{ seed: 1, answer: { stufe: 5, merkmale: [] } }]
+      - type: categorization
+        id: stoerung
+        text: Worauf antwortet die zweite Person, auf die Sache oder auf die Beziehung?
+        explanation: Antwortet jemand auf die Beziehung, während die andere Person die Sache meint, ist das Gespräch gestört.
+        criterion: Ebene
+        categories: [Sache, Beziehung]
+        items:
+          - {
+              text: "„Der Akku ist leer.“ – „Ich lade ihn gleich.“",
+              category: Sache,
+              hint: Antwortet die Person auf das Gerät oder auf einen Vorwurf?,
+              reason: Die Antwort handelt vom Akku.,
+            }
+          - {
+              text: "„Der Akku ist leer.“ – „Ich bin also an allem schuld?“",
+              category: Beziehung,
+              hint: Was liest die Person aus dem Satz heraus?,
+              reason: "Sie hört einen Vorwurf und verteidigt sich.",
+            }
+          - {
+              text: "„Die Suppe ist kalt.“ – „Dann mach sie dir doch selbst!“",
+              category: Beziehung,
+              hint: Wird über die Suppe gesprochen?,
+              reason: "Die Antwort handelt vom Verhalten, nicht von der Suppe.",
+            }
+          - {
+              text: "„Wann kommst du?“ – „Gegen halb sieben.“",
+              category: Sache,
+              hint: Was wird gefragt und was beantwortet?,
+              reason: Frage und Antwort bleiben bei der Uhrzeit.,
+            }
+      - type: single-choice
+        id: warum-gestoert
+        text: Emre sagt „Du hast schon wieder deinen Teil nicht fertig“. Warum ist das Gespräch danach gestört?
+        options:
+          - text: Nele hört vor allem ein Urteil über sich und antwortet darauf.
+            correct: true
+            info: "„Schon wieder“ macht aus einer Sache ein Urteil über die Person."
+          - text: Nele versteht das Wort „Teil“ nicht.
+            correct: false
+            info: Die Wörter versteht sie. Gestört ist die Beziehung zwischen den beiden.
+          - text: Emre hat zu wenig Fachwörter benutzt.
+            correct: false
+            info: Fachwörter haben mit dem Streit nichts zu tun.
+          - text: Ein Vorwurf ist immer falsch, weil er die Sache verschweigt.
+            correct: false
+            info: Die Sache steckt im Satz. Ein Vorwurf kann sogar berechtigt sein, nur die Form stört.
+        explanation: Wer auf das Urteil antwortet, lässt die Sache liegen.
+      - type: vue-component
+        id: regler-fassung-streit
+        component: Regler
+        props:
+          modus: fassung
+          links: Sachebene
+          rechts: Beziehungsebene
+          tasks:
+            - situation: Beim Gruppenprojekt fehlt Neles Teil. Morgen ist Abgabe.
+              text: Du hast schon wieder deinen Teil nicht fertig.
+              ziel: 2
+              fassungen:
+                - Uns fehlt noch dein Teil zum Plakat. Schaffst du ihn bis heute Abend?
+                - Du bist einfach unzuverlässig, das wissen alle.
+                - Naja, auf dich kann man ja immer zählen.
+              hinweis: "Welche Fassung nennt die Sache, ohne die Person zu bewerten?"
+            - situation: Der kleine Bruder hat das Licht brennen lassen.
+              text: Du lässt immer überall das Licht an!
+              ziel: 2
+              fassungen:
+                - Im Flur brennt noch Licht. Machst du es bitte aus?
+                - Du bist so was von schusselig.
+                - Schön, dass du uns die Stromrechnung so leicht machst.
+              hinweis: "Welche Fassung bleibt bei dem, was jetzt ist?"
+            - situation: Die Freundin hat die Verabredung vergessen.
+              text: Dir bin ich wohl völlig egal.
+              ziel: 2
+              fassungen:
+                - Ich habe auf dich gewartet und war enttäuscht. Können wir neu ausmachen?
+                - Du denkst sowieso nur an dich selbst.
+                - Ach, du hattest sicher Wichtigeres vor als mich.
+              hinweis: "Welche Fassung sagt, was war und was du dir wünschst, ohne die andere anzugreifen?"
+        examples:
+          accepted: [{ seed: 1, answer: { fassung: 0 } }]
+          rejected: [{ seed: 1, answer: { fassung: 1 } }]
+      - type: true-false
+        id: ich-botschaft
+        text: "„Ich bin sauer, weil du immer alles versaust“ ist eine Ich-Botschaft ohne Angriff."
+        answer: false
+        explanation: "Sie beginnt mit „ich“, greift aber mit „immer alles versaust“ die Person an. Entscheidend ist, ob die Sache bleibt und die Person nicht abgewertet wird."
+  - type: section
+    id: schreiben
+    title: Formuliere um
+    blocks:
+      - type: open-task
+        id: geschirr-umformulieren
+        task: |
+          Ali sagt zu seiner Schwester: „Nie räumst du dein Geschirr weg, du bist so faul!“ Formuliere den Satz so um,
+          dass die Sache bleibt und die Beziehung nicht leidet. Erkläre dann, was du geändert hast.
+        points:
+          - text: Dein Satz nennt die Sache, nämlich das Geschirr.
+            source: /ebenen/streit/#erklaerung
+          - text: Er enthält kein „nie“, „immer“ oder ein Urteil wie „faul“.
+            source: /ebenen/streit/#erklaerung
+          - text: Er sagt ein Anliegen als Bitte oder Ich-Botschaft.
+            source: /ebenen/streit/#erklaerung
+          - text: Du erklärst mindestens eine Änderung.
+            source: /ebenen/trennen/#erklaerung
+        solution: |
+          „Dein Teller steht noch auf dem Tisch. Ich möchte jetzt dort lernen, räumst du ihn bitte weg?“ Geändert ist:
+          Aus „nie“ und „faul“ ist eine Beobachtung und eine Bitte geworden.
