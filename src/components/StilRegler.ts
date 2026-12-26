@@ -26,7 +26,9 @@ export function generate(seed: number, _props?: Props): Task {
   const f = fassung(seed * 7);
   const art = (seed - 1) % 4;
   const nomen = [f.plan.nomen, f.plan.folgeNomen];
-  const verben = [f.plan.verbform, f.plan.folgeVerbal.split(" ")[0] ?? ""];
+  const erstes = f.plan.folgeVerbal.split(" ")[0] ?? "";
+  // „einladen“ is separable: both parts carry the action
+  const verben = [f.plan.verbform, f.plan.folgeVerb === "einladen" ? `${erstes} … ein` : erstes];
   const satz =
     art === 0 ? verbalsatz(f) : art === 1 ? nominalsatz(f) : art === 2 ? mischsatz(f, "verb") : mischsatz(f, "nomen");
   const tragend =

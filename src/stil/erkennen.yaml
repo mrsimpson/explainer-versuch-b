@@ -1,0 +1,96 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Verb oder Nomen trägt die Handlung?
+description: Nominalstil und Verbalstil unterscheiden und sagen, wann welcher nützt.
+competencies: [nominalstil-und-verbalstil]
+scope: |
+  Im Verbalstil tragen Verben die Handlung (nachdem es gelandet war), im Nominalstil Nomen (nach der Landung). Auf
+  dem Regler „Verbalstil – Nominalstil“ liegen auch Mischformen. Der Nominalstil ist kurz und genau, kann aber schwer
+  zu lesen sein, besonders wenn mehrere Nomen aufeinander folgen.
+blocks:
+  - type: section
+    id: einstieg
+    title: Zwei Sätze, eine Sache
+    blocks:
+      - type: table
+        caption: Ein Vorfall, zwei Stile
+        rowHeaders: true
+        rows:
+          - [A, "Nachdem der Kühlschrank auf dem Dach gelandet war, begrüßten ihn die Möwen."]
+          - [B, "Nach der Landung des Kühlschranks auf dem Dach erfolgte die Begrüßung durch die Möwen."]
+      - type: text
+        text: Beide Sätze erzählen dasselbe. Welche Wörter sagen in A, was passiert, und welche in B?
+  - type: section
+    id: erklaerung
+    title: Wer trägt die Handlung?
+    blocks:
+      - type: text
+        text: |
+          In A sagen Verben, was passiert: *gelandet war*, *begrüßten*. In B stecken dieselben Handlungen in Nomen:
+          *Landung*, *Begrüßung*. Das Verb *erfolgte* sagt nur noch, dass etwas geschieht.
+      - type: table
+        caption: Zwei Stile
+        header: [Stil, Woran man ihn erkennt]
+        rowHeaders: true
+        rows:
+          - [Verbalstil, "Die Handlung steht in Verben, oft mit Nebensätzen. Gut zum Erzählen."]
+          - [Nominalstil, "Die Handlung steht in Nomen. Kurz und genau, aber oft schwer zu lesen."]
+      - type: text
+        text: |
+          Nominalstil hilft bei Überschriften, Plänen und Formularen. Stehen viele Nomen hintereinander, verliert man
+          den Überblick: „Die Durchführung der Überprüfung der Einhaltung der Regeln …“
+  - type: section
+    id: uebung
+    title: Übung
+    blocks:
+      - type: matching
+        id: verb-nomen
+        text: Welches Nomen gehört zum Verb?
+        explanation: Im Nominalstil wird aus dem Verb ein Nomen. Beim Nomen hat es oft eine eigene Form.
+        pairs:
+          - { left: landen, right: die Landung }
+          - { left: ankommen, right: die Ankunft }
+          - { left: entscheiden, right: die Entscheidung }
+          - { left: beginnen, right: der Beginn }
+      - type: vue-component
+        id: stil-regler
+        component: StilRegler
+        examples:
+          accepted:
+            - { seed: 1, answer: { stufe: 1, woerter: ["zurückgekehrt war", "lud … ein"] } }
+          rejected:
+            - { seed: 1, answer: { stufe: 5, woerter: ["zurückgekehrt war", "lud … ein"] } }
+      - type: single-choice
+        id: wann-nominal
+        text: Wo passt der Nominalstil am besten?
+        options:
+          - text: auf einem Aushang mit den Öffnungszeiten und Terminen
+            correct: true
+            info: "Kurze Angaben wie „Abgabe bis Freitag“ sparen Platz und sind schnell zu erfassen."
+          - text: in einer Erzählung von deinem Wochenende
+            correct: false
+            info: Beim Erzählen machen Verben die Handlung lebendig.
+          - text: in einer Anleitung, die ein Kind vorliest
+            correct: false
+            info: Kinder verstehen Sätze mit Verben leichter.
+          - text: in einer Entschuldigung an einen Freund
+            correct: false
+            info: Hier wirkt Nominalstil steif und fern.
+        explanation: Nominalstil nützt, wenn wenig Platz ist und die Lesenden den Zusammenhang kennen.
+      - type: multiple-choice
+        id: schwerer-satz
+        text: |
+          „Nach Erfolgen der Prüfung der Anmeldung der Teilnehmer erfolgt die Versendung der Bestätigung.“ Was stimmt?
+        options:
+          - text: Der Satz ist kurz, aber schwer zu verstehen.
+            correct: true
+            info: Die vielen Nomen und Genitive verlangen, dass man alles im Kopf behält.
+          - text: Man erkennt nicht leicht, wer prüft und wer versendet.
+            correct: true
+            info: Die handelnden Personen sind verschwunden.
+          - text: Ein Satz mit mehr Nomen ist immer genauer.
+            correct: false
+            info: Mehr Nomen machen den Satz nicht genauer. Die Personen fehlen sogar.
+          - text: Der Satz ist im Verbalstil geschrieben.
+            correct: false
+            info: Die Handlungen stehen in Nomen, also im Nominalstil.
+        explanation: Kurz ist nicht dasselbe wie verständlich.

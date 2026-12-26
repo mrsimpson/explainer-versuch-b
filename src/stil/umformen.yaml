@@ -1,0 +1,126 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Sätze umformen
+description: Sätze vom Verbalstil in den Nominalstil und zurück umformen.
+competencies: [nominalstil-und-verbalstil]
+scope: |
+  Beim Umformen in den Nominalstil wird aus dem Verb ein Nomen, aus dem Subjekt ein Genitiv und aus der Konjunktion eine
+  Präposition: nachdem wird nach, bevor wird vor, weil wird wegen. Sinn, Zeit oder Grund bleiben gleich. In den
+  Verbalstil geht es umgekehrt.
+blocks:
+  - type: section
+    id: einstieg
+    title: Was steht da eigentlich?
+    blocks:
+      - type: table
+        caption: Ein Satz aus einem Aushang und seine Fassung in Alltagssprache
+        rowHeaders: true
+        rows:
+          - [Aushang, "Wegen des Ausfalls des Zuges erfolgte die Organisation eines Busses durch die Schule."]
+          - [so sagt man es, "Weil der Zug ausgefallen war, organisierte die Schule einen Bus."]
+  - type: section
+    id: erklaerung
+    title: Drei Schritte
+    blocks:
+      - type: table
+        caption: Vom Verbalstil zum Nominalstil
+        header: [Was, wird zu]
+        rowHeaders: true
+        rows:
+          - [Verb, "Nomen: *ausfallen* wird *Ausfall*"]
+          - [Subjekt, "Genitiv: *der Zug* wird *des Zuges*"]
+          - [Konjunktion, "Präposition: *weil* wird *wegen*, *nachdem* wird *nach*, *bevor* wird *vor*"]
+      - type: text
+        text: |
+          Zurück geht es umgekehrt. Prüfe am Ende: Sagt der neue Satz dasselbe, mit derselben Zeit oder demselben
+          Grund?
+  - type: section
+    id: uebung
+    title: Übung
+    blocks:
+      - type: matching
+        id: konjunktion-praeposition
+        text: Welche Präposition ersetzt die Konjunktion im Nominalstil?
+        explanation: Die Konjunktion leitet den Nebensatz ein, die Präposition das Nomen.
+        pairs:
+          - { left: nachdem, right: nach }
+          - { left: bevor, right: vor }
+          - { left: weil, right: wegen }
+          - { left: obwohl, right: trotz }
+      - type: vue-component
+        id: umformen-waehlen
+        component: StilUmbau
+        props: { schwer: false }
+        examples:
+          accepted:
+            [
+              {
+                seed: 1,
+                answer:
+                  { satz: "Nach der Landung des Kühlschranks auf dem Dach erfolgte die Begrüßung durch die Möwen." },
+              },
+            ]
+          rejected:
+            [
+              {
+                seed: 1,
+                answer:
+                  { satz: "Vor der Landung des Kühlschranks auf dem Dach erfolgte die Begrüßung durch die Möwen." },
+              },
+            ]
+      - type: single-choice
+        id: genitiv
+        text: "Ergänze: „Nach dem Beginn ___ fing es an zu regnen.“ (das Konzert)"
+        options:
+          - text: des Konzerts
+            correct: true
+            info: Das Subjekt steht jetzt im Genitiv.
+          - text: das Konzert
+            correct: false
+            info: Das ist der Nominativ. Nach „Beginn“ braucht es den Genitiv.
+          - text: dem Konzert
+            correct: false
+            info: Das ist der Dativ. Er passt nicht nach „Beginn“.
+          - text: den Konzert
+            correct: false
+            info: Diese Form passt zu keinem Fall des Wortes.
+        explanation: Aus dem Subjekt „das Konzert“ wird „des Konzerts“.
+      - type: vue-component
+        id: umformen-karten
+        component: StilUmbau
+        props: { schwer: true }
+        examples:
+          accepted:
+            [
+              {
+                seed: 1,
+                answer:
+                  { satz: "Nach der Landung des Kühlschranks auf dem Dach erfolgte die Begrüßung durch die Möwen." },
+              },
+            ]
+          rejected:
+            [
+              {
+                seed: 1,
+                answer:
+                  { satz: "Nach der Landung der Kühlschrank auf dem Dach erfolgte die Begrüßung durch die Möwen." },
+              },
+            ]
+  - type: section
+    id: schreiben
+    title: Schreibe um
+    blocks:
+      - type: open-task
+        id: aushang-umschreiben
+        task: |
+          Ein Aushang sagt: „Vor Beginn der Probe erfolgt das Aufstellen der Stühle durch die Klasse 9b.“ Schreibe ihn
+          für deine Mitschüler im Verbalstil. Nenne dann eine Stelle, an der der Nominalstil praktisch wäre.
+        points:
+          - text: Du nennst die Klasse 9b als Handelnde mit einem Verb.
+            source: /stil/umformen/#erklaerung
+          - text: Du behältst das Zeitverhältnis „vor“ als „bevor“.
+            source: /stil/umformen/#erklaerung
+          - text: Du nennst einen Ort für den Nominalstil und sagst, warum er dort passt.
+            source: /stil/erkennen/#erklaerung
+        solution: |
+          Bevor die Probe beginnt, stellt die Klasse 9b die Stühle auf. Der Nominalstil passt auf einem Zeitplan,
+          zum Beispiel „Aufbau 9b, Probenbeginn 14 Uhr“, weil dort wenig Platz ist.

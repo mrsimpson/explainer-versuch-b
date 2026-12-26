@@ -1,0 +1,185 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Fachsprache
+description: Merkmale einer Fachsprache im Wortschatz und im Satzbau beschreiben.
+competencies: [fachsprache]
+scope: |
+  Fachsprache ist die Sprache eines Fachs. Im Wortschatz stehen Fachwörter, oft Fremdwörter und lange
+  Zusammensetzungen; ein Fachwort ist genau festgelegt, etwa Natriumchlorid statt Kochsalz. Im Satzbau sind Passiv,
+  Sätze ohne handelnde Person und Nominalstil häufig. Auf dem Regler „Alltagssprache – Fachsprache“ liegen Texte oft
+  weiter rechts, wenn auch der Nominalstil zunimmt. Fachsprache ist genau, aber für Außenstehende schwer.
+blocks:
+  - type: section
+    id: einstieg
+    title: Aus dem Chemiebuch
+    blocks:
+      - type: table
+        caption: Derselbe Vorgang, zweimal erzählt
+        rowHeaders: true
+        rows:
+          - [Küche, "Ich koche Salzwasser, bis nur noch das Salz im Topf bleibt."]
+          - [Chemiebuch, "Die Natriumchloridlösung wird erhitzt, bis das Wasser vollständig verdampft ist."]
+  - type: section
+    id: erklaerung
+    title: Wortschatz und Satzbau
+    blocks:
+      - type: table
+        caption: Merkmale einer Fachsprache
+        header: [Bereich, Merkmale]
+        rowHeaders: true
+        rows:
+          - [Wortschatz, "Fachwörter, Fremdwörter, lange Zusammensetzungen wie *Natriumchloridlösung*"]
+          - [Satzbau, "Passiv (*wird erhitzt*), keine Person, Nominalstil"]
+      - type: text
+        text: |
+          Ein Fachwort ist **genauer festgelegt** als ein Alltagswort: *Natriumchlorid* meint genau einen Stoff,
+          *Salz* auch andere. So verstehen sich Fachleute ohne Umschreiben. Andere müssen nachschlagen. Oft wandern
+          Fachsprache und Nominalstil gemeinsam nach rechts.
+  - type: section
+    id: uebung
+    title: Übung
+    blocks:
+      - type: vue-component
+        id: netz-fachwort
+        component: Wortnetz
+        props:
+          modus: verbindungen
+          arten: [Synonym, Oberbegriff, Unterbegriff, Wortfamilie]
+          proben:
+            - "Probe: Kann das Wort im Satz das Kernwort ersetzen, ohne dass sich der Sinn ändert?"
+            - "Probe: Stimmt „Ein … ist ein …“ mit dem Kernwort vorn?"
+            - "Probe: Stimmt der Satz mit dem Kernwort hinten?"
+            - "Probe: Steckt derselbe Wortstamm darin?"
+          tasks:
+            - wort: Karies
+              satz: Zucker fördert Karies.
+              kandidaten:
+                - { wort: Zahnfäule, art: Synonym }
+                - { wort: Krankheit, art: Oberbegriff }
+                - { wort: Wurzelkaries, art: Unterbegriff }
+                - { wort: kariös, art: Wortfamilie }
+            - wort: Muskel
+              satz: Beim Sport verletzte sich Mira einen Muskel am Bein.
+              kandidaten:
+                - { wort: Musculus, art: Synonym }
+                - { wort: Organ, art: Oberbegriff }
+                - { wort: Herzmuskel, art: Unterbegriff }
+                - { wort: muskulös, art: Wortfamilie }
+        examples:
+          accepted: [{ seed: 1, answer: { arten: [Synonym, Oberbegriff, Unterbegriff, Wortfamilie] } }]
+          rejected: [{ seed: 1, answer: { arten: [Oberbegriff, Synonym, Unterbegriff, Wortfamilie] } }]
+      - type: categorization
+        id: wortschatz-satzbau
+        text: Gehört das Merkmal zum Wortschatz oder zum Satzbau?
+        explanation: Fachsprache zeigt sich in den Wörtern und in der Art, Sätze zu bauen.
+        criterion: Bereich
+        categories: [Wortschatz, Satzbau]
+        items:
+          - {
+              text: "„Die Probe wird gewogen.“",
+              category: Satzbau,
+              hint: Schau auf die Form des ganzen Satzes.,
+              reason: Das Passiv ist eine Frage des Satzbaus.,
+            }
+          - {
+              text: "„Diffusion“",
+              category: Wortschatz,
+              hint: Es geht um ein einzelnes Wort.,
+              reason: Ein Fremdwort mit fester Bedeutung.,
+            }
+          - {
+              text: "„Wärmeleitfähigkeit“",
+              category: Wortschatz,
+              hint: Es geht um ein einzelnes Wort.,
+              reason: Eine lange Zusammensetzung.,
+            }
+          - {
+              text: "„Nach Erwärmung erfolgt die Messung.“",
+              category: Satzbau,
+              hint: "Achte darauf, wie der Satz gebaut ist.",
+              reason: "Nominalstil ist eine Art, Sätze zu bauen.",
+            }
+          - {
+              text: "„Es wird angenommen, dass …“",
+              category: Satzbau,
+              hint: Wer handelt hier?,
+              reason: Ein Satz ohne handelnde Person.,
+            }
+      - type: vue-component
+        id: regler-fach
+        component: Regler
+        props:
+          modus: einordnen
+          links: Alltagssprache
+          rechts: Fachsprache
+          tasks:
+            - text: Die Flüssigkeit wird erhitzt, bis das Wasser vollständig verdampft ist.
+              stufen: [3, 4]
+              merkmale: [Fachwort oder Fremdwort, Passiv oder ohne Person, lange Zusammensetzung]
+              zeigt: [1]
+              hinweis: Wer handelt, und welche Wörter würde man auch zu Hause sagen?
+            - text: Die Natriumchloridlösung wird bis zum vollständigen Verdampfen des Lösungsmittels erhitzt.
+              stufen: [5]
+              merkmale: [Fachwort oder Fremdwort, Passiv oder ohne Person, lange Zusammensetzung]
+              zeigt: [0, 1, 2]
+              hinweis: Prüfe Wörter und Satzbau nacheinander.
+            - text: Koch das Salzwasser, bis nur noch Salz da ist.
+              stufen: [1]
+              merkmale: [Fachwort oder Fremdwort, Passiv oder ohne Person, lange Zusammensetzung]
+              zeigt: []
+              hinweis: Würdest du das so zu Hause sagen?
+            - text: Bei der Photosynthese stellt die Pflanze mit Licht Zucker her.
+              stufen: [3, 4]
+              merkmale: [Fachwort oder Fremdwort, Passiv oder ohne Person, lange Zusammensetzung]
+              zeigt: [0]
+              hinweis: Ein Wort ist aus dem Fach, der Satz ist sonst einfach gebaut.
+        examples:
+          accepted: [{ seed: 1, answer: { stufe: 3, merkmale: [1] } }]
+          rejected: [{ seed: 1, answer: { stufe: 1, merkmale: [1] } }]
+      - type: vue-component
+        id: regler-stil-absatz
+        component: Regler
+        props:
+          modus: einordnen
+          links: Verbalstil
+          rechts: Nominalstil
+          tasks:
+            - situation: Ein Absatz aus einem erfundenen Schulbuch.
+              text: Die Erwärmung der Lösung erfolgt bis zur vollständigen Verdampfung des Wassers.
+              stufen: [5]
+              merkmale: [Handlungen stehen in Nomen, Handlungen stehen in Verben]
+              zeigt: [0]
+              hinweis: Wo steht, was passiert?
+            - situation: Ein Absatz aus einem erfundenen Schulbuch.
+              text: Man erwärmt die Lösung, bis das Wasser vollständig verdampft ist.
+              stufen: [1, 2]
+              merkmale: [Handlungen stehen in Nomen, Handlungen stehen in Verben]
+              zeigt: [1]
+              hinweis: Wo steht, was passiert?
+            - situation: Ein Absatz aus einem erfundenen Schulbuch.
+              text: Nach der Erwärmung der Lösung verdampft das Wasser vollständig.
+              stufen: [3]
+              merkmale: [Handlungen stehen in Nomen, Handlungen stehen in Verben]
+              zeigt: [0, 1]
+              hinweis: Prüfe beide Handlungen einzeln.
+        examples:
+          accepted: [{ seed: 1, answer: { stufe: 5, merkmale: [0] } }]
+          rejected: [{ seed: 1, answer: { stufe: 1, merkmale: [0] } }]
+  - type: section
+    id: schreiben
+    title: Erkläre es
+    blocks:
+      - type: open-task
+        id: fachsatz-erklaeren
+        task: |
+          Erkläre diesen Satz einem Kind aus der fünften Klasse in Alltagssprache: „Die Natriumchloridlösung wird bis zum
+          vollständigen Verdampfen des Lösungsmittels erhitzt.“ Sage auch, was dabei ungenauer wird.
+        points:
+          - text: Du sagst mit einem Verb, wer etwas tut.
+            source: /stil/fachsprache/#erklaerung
+          - text: Du ersetzt mindestens zwei Fachwörter durch Alltagswörter.
+            source: /stil/fachsprache/#erklaerung
+          - text: Du nennst eine Stelle, die ungenauer wird, etwa „Salz“ statt „Natriumchlorid“.
+            source: /stil/fachsprache/#erklaerung
+        solution: |
+          Man kocht Salzwasser so lange, bis das ganze Wasser weg ist. Dann bleibt das Salz übrig. Ungenauer wird, um
+          welches Salz es geht: „Natriumchlorid“ meint genau das Kochsalz-Mineral, „Salz“ kann vieles meinen.

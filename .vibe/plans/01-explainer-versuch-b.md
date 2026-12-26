@@ -4,7 +4,7 @@
 archetype: explainer
 phase: code
 prePushFailures: 0
-failedChecks: { checks-pass: 4 }
+failedChecks: { checks-pass: 6 }
 ---
 
 # Plan: explainer-versuch-b, first version
@@ -280,7 +280,7 @@ Kapitelordner anlegen, Seiten in `chapter.yaml`, Kapitel in `src/app.yaml`, Aufg
 - [x] Stil.ts, StilUmbau, StilRegler und WirkRegler mit Tests über viele Seeds bauen.
 - [x] Kapitel 1 Sprachwandel: Wiederholungsseite, ursachen, frueher-heute.
 - [x] Kapitel 2 Dialekt: Wiederholungsseite, merkmale, passend.
-- [ ] Kapitel 3 Stil und Fachsprache: Wiederholungsseite, erkennen, umformen, fachsprache.
+- [x] Kapitel 3 Stil und Fachsprache: Wiederholungsseite, erkennen, umformen, fachsprache.
 - [ ] Kapitel 4: Seite ebenen/streit.
 - [ ] Kapitel 5 Beeinflussung: Wiederholungsseite, woerter, saetze.
 - [ ] Kapitel 6 Abwertende Sprache: muster, vermeiden.

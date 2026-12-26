@@ -1,0 +1,15 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Das brauchst du hier
+description: "Kurz wiederholt: Wann ein Verb oder Adjektiv als Nomen gebraucht wird."
+recap: deutsch/nominalisierung-grossschreiben
+scope: |
+  Wiederholung: Verben und Adjektive, die als Nomen gebraucht werden, schreibt man groß, etwa das Lesen, beim
+  Schwimmen, etwas Neues.
+blocks:
+  - type: text
+    text: |
+      **Großschreibung von Nominalisierungen:** Kannst du Verben und Adjektive, die als Nomen gebraucht werden,
+      erkennen und großschreiben?
+
+      Signale sind Artikel oder Wörter wie „beim“ und „etwas“: **das Lesen**, **beim Schwimmen**, **etwas Neues**.
+      Der Nominalstil baut auf solchen Nomen auf. Auch Nomen wie „Landung“ tragen eine Handlung.
