@@ -90,6 +90,10 @@ Sprache: Deutsch.
 - Brüder Grimm, Der Froschkönig oder der eiserne Heinrich (1857), gemeinfrei, Wortlaut nach
   https://de.wikisource.org/wiki/Der_Froschk%C3%B6nig_oder_der_eiserne_Heinrich_(1857)
 
+- Zusätzlich beim Bauen: Wikipedia „Niederdeutsche Sprache“ (Water) und „Berliner Dialekt“ (ick, det, wat, g wird am
+  Wortanfang meist zu j); DWDS „freisetzen“ (OpenThesaurus dort: „verhüllend“ für kündigen).
+- Die Dialektsätze („Ick hab det nich jesehn.“, „Ik will Water.“) sind aus diesen Regeln selbst gebildet, nicht belegt.
+
 ### Gesehen, nicht benutzt
 Die Lernlandkarte nennt bei den Bausteinen eine vorhandene App mit Seitenadressen. Sie wurde nicht geöffnet.
 
@@ -285,7 +289,7 @@ Kapitelordner anlegen, Seiten in `chapter.yaml`, Kapitel in `src/app.yaml`, Aufg
 - [x] Kapitel 5 Beeinflussung: Wiederholungsseite, woerter, saetze.
 - [x] Kapitel 6 Abwertende Sprache: muster, vermeiden.
 <!-- tasks: pages (8 added): the other pages or screens, after the pattern -->
-- [ ] Update the content guide so that it describes the app as built (`app-content-matches`).
+- [x] Update the content guide so that it describes the app as built (`app-content-matches`).
 - [ ] Run `npx --no -- lernapps check` until it passes.
 - [ ] Look at every screen and state, at 360 px and on a desktop, as "Look at the app" of skill `lernapps-cli` says.
       Compare each with its sketch.
