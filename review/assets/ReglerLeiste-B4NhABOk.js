@@ -1,0 +1,1 @@
+var e=[1,2,3,4,5];function t(e,t,n){return e===1?`ganz bei „${t}“`:e===2?`eher bei „${t}“`:e===3?`dazwischen`:e===4?`eher bei „${n}“`:`ganz bei „${n}“`}export{t as n,e as t};
