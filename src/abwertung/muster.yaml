@@ -1,0 +1,143 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Muster, die abwerten
+description: Verallgemeinerung, Klischee, abwertende Bezeichnung und Witz auf Kosten einer Gruppe erkennen.
+competencies: [diskriminierende-sprache]
+scope: |
+  Diskriminierende Sprache wertet Menschen wegen einer Gruppe ab, zu der sie gezählt werden. Muster sind die
+  Verallgemeinerung über eine ganze Gruppe, das Klischee (eine feste, vereinfachte Vorstellung über eine Gruppe, die
+  auf viele Einzelne nicht zutrifft), die abwertende Bezeichnung und der Witz auf Kosten einer Gruppe. Die Beispiele
+  handeln nur von erfundenen Gruppen. Beleidigungen für echte Gruppen werden hier nicht ausgeschrieben.
+blocks:
+  - type: section
+    id: einstieg
+    title: Ein Spruch auf dem Flur
+    blocks:
+      - type: quote
+        text: Die aus der 9c sind alle Angeber.
+        origin:
+          author: jemand aus der Parallelklasse
+        source: eigenes Beispiel
+        licence: CC0-1.0
+      - type: text
+        text: In der 9c sitzen 27 Jugendliche. Was behauptet der Satz über jede und jeden von ihnen?
+  - type: section
+    id: erklaerung
+    title: Vier Muster
+    blocks:
+      - type: table
+        caption: Muster mit Beispielen aus erfundenen Gruppen
+        header: [Muster, Beispiel]
+        rowHeaders: true
+        rows:
+          - [Verallgemeinerung, "„Alle Zorkianer sind laut.“"]
+          - [Klischee, "„Zorkianer können eben nicht tanzen.“ Ein Klischee: fest und falsch."]
+          - [abwertende Bezeichnung, "„Schleimlinge“ statt Zorkianer"]
+          - [Witz auf Kosten einer Gruppe, "Ein Witz nur darüber, wie dumm Zorkianer seien."]
+      - type: text
+        text: |
+          Frage zuerst: **Geht es um eine Person oder um eine Gruppe?** Dann: **Beschreibt der Satz, oder urteilt er?**
+          Eine Beschreibung nennt, was jemand getan hat. Ein Urteil sagt, wie jemand „ist“.
+      - type: definition
+        term: Klischee
+        explanation: Eine feste, vereinfachte Vorstellung über eine Gruppe. Sie trifft auf viele Einzelne nicht zu.
+  - type: section
+    id: uebung
+    title: Übung
+    blocks:
+      - type: categorization
+        id: welches-muster
+        text: Welches Muster steckt im Satz?
+        explanation: Die Muster überschneiden sich oft. Frage zuerst, ob alle gemeint sind, dann wie genannt wird.
+        criterion: Muster
+        categories: [Verallgemeinerung, Bezeichnung, Witz]
+        items:
+          - {
+              text: "„Die Zorkianer sind alle faul.“",
+              category: Verallgemeinerung,
+              hint: "Wie viele Personen sind gemeint?",
+              reason: "„alle“ spricht über jeden Einzelnen.",
+            }
+          - {
+              text: "„Da kommen wieder die Schleimlinge.“",
+              category: Bezeichnung,
+              hint: "Wie werden die Leute genannt?",
+              reason: "Der Name selbst wertet ab.",
+            }
+          - {
+              text: "„Wie viele Zorkianer braucht man für eine Glühbirne? Alle, weil keiner Lichtschalter versteht.“",
+              category: Witz,
+              hint: "Wozu dient der Satz?",
+              reason: "Die Pointe lebt davon, die Gruppe als dumm darzustellen.",
+            }
+          - {
+              text: "„Niemand aus Zork kann pünktlich sein.“",
+              category: Verallgemeinerung,
+              hint: "Gilt das für jeden?",
+              reason: "„niemand“ fasst alle zusammen.",
+            }
+      - type: vue-component
+        id: regler-abwertend
+        component: Regler
+        props:
+          modus: einordnen
+          links: sachlich
+          rechts: abwertend
+          tasks:
+            - text: Bei der Mannschaft des FC Wolkenkuckucksheim kamen am Samstag drei Spieler zu spät.
+              stufen: [1]
+              merkmale: [alle oder nie, abwertendes Wort, Urteil über das Wesen]
+              zeigt: []
+              hinweis: "Gilt das wirklich für jeden einzelnen Menschen dieser Gruppe?"
+            - text: Die aus der 9c sind alle Angeber.
+              stufen: [4, 5]
+              merkmale: [alle oder nie, abwertendes Wort, Urteil über das Wesen]
+              zeigt: [0, 2]
+              hinweis: "Gilt das wirklich für jeden einzelnen Menschen dieser Gruppe?"
+            - text: Ihr Kuckuckshirne aus Wolkenkuckucksheim!
+              stufen: [5]
+              merkmale: [alle oder nie, abwertendes Wort, Urteil über das Wesen]
+              zeigt: [1]
+              hinweis: "Wie werden die Menschen genannt?"
+            - text: Zorkianer sind halt nicht so schlau, das weiß jeder.
+              stufen: [4, 5]
+              merkmale: [alle oder nie, abwertendes Wort, Urteil über das Wesen]
+              zeigt: [0, 2]
+              hinweis: "Gilt das wirklich für jeden einzelnen Menschen dieser Gruppe?"
+            - text: Mira aus der 9c hat gestern zweimal ihre eigene Lösung gelobt.
+              stufen: [1, 2]
+              merkmale: [alle oder nie, abwertendes Wort, Urteil über das Wesen]
+              zeigt: []
+              hinweis: "Wird beschrieben, was passiert ist, oder wie jemand ist?"
+        examples:
+          accepted: [{ seed: 1, answer: { stufe: 1, merkmale: [] } }]
+          rejected: [{ seed: 1, answer: { stufe: 5, merkmale: [] } }]
+      - type: single-choice
+        id: warum-klischee
+        text: "„Zorkianer können eben nicht tanzen.“ Warum ist dieses Klischee problematisch?"
+        options:
+          - text: Es schreibt jedem Einzelnen eine Eigenschaft zu, ohne ihn zu kennen.
+            correct: true
+            info: "Es ist ein Klischee: Es vereinfacht und gilt nicht für alle."
+          - text: Weil Tanzen eine Fähigkeit ist, die Zorkianer nie brauchen.
+            correct: false
+            info: Ob sie das Tanzen brauchen, spielt keine Rolle.
+          - text: Es ist nur problematisch, wenn man es laut sagt.
+            correct: false
+            info: Auch leise oder geschrieben schreibt es Menschen etwas zu.
+          - text: Es wäre in Ordnung, wenn man ein Beispiel dazu kennt.
+            correct: false
+            info: Ein Beispiel sagt nichts über alle anderen.
+        explanation: Ein Klischee ersetzt das Kennenlernen durch eine fertige Vorstellung.
+      - type: matching
+        id: muster-frage
+        text: Welche Prüffrage passt zum Muster?
+        explanation: Jede Frage macht sichtbar, was der Satz behauptet, ohne es zu belegen.
+        pairs:
+          - { left: Verallgemeinerung, right: "Gilt das wirklich für jeden einzelnen Menschen?" }
+          - { left: abwertende Bezeichnung, right: "Wie nennt die Gruppe sich selbst?" }
+          - { left: Witz auf Kosten einer Gruppe, right: "Worüber soll man eigentlich lachen?" }
+      - type: true-false
+        id: nur-witz
+        text: Ein abwertender Satz ist harmlos, wenn er als Witz gemeint ist.
+        answer: false
+        explanation: Auch ein Witz kann Menschen als minderwertig darstellen. Wer betroffen ist, hört die Abwertung.

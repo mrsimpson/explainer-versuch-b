@@ -1,0 +1,138 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Sachlich sagen
+description: Abwertende und verallgemeinernde Sätze als genaue Aussagen über eine Person und eine Sache neu fassen.
+competencies: [diskriminierende-sprache]
+scope: |
+  Diskriminierende Sprache vermeidet, wer genau sagt, was eine Person getan oder gesagt hat, statt eine ganze Gruppe zu
+  beurteilen, und Bezeichnungen wählt, die nicht abwerten. Wie Menschen genannt werden möchten, sagt am besten die
+  Gruppe selbst. Die Beispiele handeln von erfundenen Gruppen. Sachlich heißt nicht, dass man Kritik nicht äußern darf.
+blocks:
+  - type: section
+    id: einstieg
+    title: Aus dem Spruch wird eine Aussage
+    blocks:
+      - type: table
+        caption: Zwei Fassungen
+        rowHeaders: true
+        rows:
+          - [Spruch, "„Die Fans des FC Wolkenkuckucksheim sind alle Krawallmacher.“"]
+          - [Aussage, "„Ein Fan hat beim Spiel am Samstag eine Flasche geworfen.“"]
+  - type: section
+    id: erklaerung
+    title: Was wird anders?
+    blocks:
+      - type: table
+        caption: Drei Schritte zur sachlichen Aussage
+        header: [Schritt, Frage]
+        rowHeaders: true
+        rows:
+          - [eine Person, "Wer genau hat etwas getan?"]
+          - [eine Sache, "Was genau ist geschehen, wann und wo?"]
+          - [Bezeichnung, "Welcher Name wertet nicht?"]
+  - type: section
+    id: uebung
+    title: Übung
+    blocks:
+      - type: vue-component
+        id: netz-abwertend
+        component: Wortnetz
+        props:
+          modus: steckbrief
+          feld: Wertung
+          werte: [aufwertend, neutral, abwertend]
+          tasks:
+            - wort: Schleimling
+              satz: Er nennt seinen Mitschüler von Zork „Schleimling“.
+              nachbarn: [Zorkianer]
+              wert: abwertend
+              hinweis: "„Schleimling“ und „Zorkianer“ meinen dieselbe Person. „Schleim“ macht sie eklig."
+            - wort: Zorkianer
+              satz: Ein Zorkianer sitzt in der ersten Reihe.
+              nachbarn: [Schleimling]
+              wert: neutral
+              hinweis: "„Zorkianer“ sagt nur, woher jemand kommt. „Schleimling“ wertet ab."
+            - wort: Kuckuckshirn
+              satz: Sie ruft einem Fan des FC Wolkenkuckucksheim „Kuckuckshirn“ zu.
+              nachbarn: [Fan des FC Wolkenkuckucksheim]
+              wert: abwertend
+              hinweis: "Beide meinen dieselbe Person. „Kuckuckshirn“ sagt, sie könne nicht denken."
+            - wort: Streber
+              satz: Er nennt Mira einen Streber, weil sie viel lernt.
+              nachbarn: [fleißige Schülerin]
+              wert: abwertend
+              hinweis: "„Streber“ und „fleißige Schülerin“ können dieselbe Person meinen. „Streber“ macht den Fleiß schlecht."
+            - wort: Fanfamilie
+              satz: Der Verein nennt seine Anhänger „unsere Fanfamilie“.
+              nachbarn: [Anhänger]
+              wert: aufwertend
+              hinweis: "„Fanfamilie“ und „Anhänger“ meinen dieselben Leute. „Familie“ klingt nach Zusammenhalt und Wärme."
+        examples:
+          accepted: [{ seed: 1, answer: { wert: abwertend } }]
+          rejected: [{ seed: 1, answer: { wert: neutral } }]
+      - type: vue-component
+        id: regler-reihe
+        component: Regler
+        props:
+          modus: reihe
+          links: sachlich
+          rechts: abwertend
+          tasks:
+            - reihe:
+                - Ein Spieler kam am Samstag zu spät.
+                - Die Spieler sind oft unzuverlässig.
+                - Die aus der Mannschaft sind alle nutzlose Trottel.
+              hinweis: "Wie viele Menschen werden gemeint, und was wird über sie gesagt?"
+            - reihe:
+                - Tom hat heute seine Hausaufgaben vergessen.
+                - Jungs vergessen eben alles. (Das ist ein Klischee.)
+                - Ihr Jungs seid zu dumm für jede Aufgabe.
+              hinweis: "Welcher Satz beschreibt, welcher urteilt über alle?"
+        examples:
+          accepted: [{ seed: 1, answer: { reihe: [0, 1, 2] } }]
+          rejected: [{ seed: 1, answer: { reihe: [2, 1, 0] } }]
+      - type: vue-component
+        id: regler-fassung-genau
+        component: Regler
+        props:
+          modus: fassung
+          links: sachlich
+          rechts: abwertend
+          tasks:
+            - situation: Du hast gesehen, dass ein Fan beim Spiel eine Flasche geworfen hat.
+              text: Die Fans aus Wolkenkuckucksheim sind alle Krawallmacher.
+              ziel: 1
+              fassungen:
+                - Ein Fan hat beim Spiel am Samstag eine Flasche geworfen.
+                - Die Fans dort sind halt so, da kann man nichts machen.
+                - Manche aus Wolkenkuckucksheim sind echt Trottel.
+              hinweis: "Welche Fassung nennt eine Person und eine Sache?"
+            - situation: In der Gruppenarbeit hat Luis aus der 9c heute nicht mitgemacht.
+              text: Die aus der 9c arbeiten nie mit.
+              ziel: 1
+              fassungen:
+                - Luis hat heute in unserer Gruppe nicht mitgearbeitet.
+                - Die 9c ist eine faule Klasse.
+                - Typisch 9c, da macht keiner was.
+              hinweis: "Wer genau hat was getan, und wann?"
+        examples:
+          accepted: [{ seed: 1, answer: { fassung: 0 } }]
+          rejected: [{ seed: 1, answer: { fassung: 1 } }]
+  - type: section
+    id: schreiben
+    title: Formuliere selbst
+    blocks:
+      - type: open-task
+        id: spruch-genau
+        task: |
+          Jemand sagt: „Die Zorkianer sind alle unhöflich.“ Du hast gesehen, dass ein Zorkianer dich heute nicht gegrüßt
+          hat. Formuliere eine sachliche Aussage und erkläre, was an dem Spruch nicht stimmt.
+        points:
+          - text: Deine Aussage spricht über eine Person, nicht über alle.
+            source: /abwertung/vermeiden/#erklaerung
+          - text: Du nennst, was geschehen ist und wann.
+            source: /abwertung/vermeiden/#erklaerung
+          - text: Du erklärst, dass „alle“ eine Verallgemeinerung ist, die eine Person nicht belegt.
+            source: /abwertung/muster/#erklaerung
+        solution: |
+          „Ein Zorkianer hat mich heute Morgen nicht gegrüßt.“ Der Spruch sagt „alle“, gesehen habe ich aber nur eine
+          Person an einem Morgen. Vielleicht hat sie mich auch nicht bemerkt.
