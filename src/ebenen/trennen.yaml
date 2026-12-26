@@ -191,3 +191,8 @@ blocks:
             correct: false
             info: Auf der Sachebene steht nur, was über das Fenster gesagt wird. Ob du handeln sollst, hängt an Situation und Ton.
         explanation: Die Sache steht im Satz. Die Beziehungsebene entsteht erst zwischen zwei Menschen in einer Situation.
+      - type: true-false
+        id: ebene-ohne-worte
+        text: Die Beziehungsebene kann sich auch ohne ein einziges Signalwort zeigen.
+        answer: true
+        explanation: Ton, Gesicht und Körperhaltung tragen die Beziehungsebene mit, auch bei nüchternen Wörtern.

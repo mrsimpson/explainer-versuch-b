@@ -1,0 +1,16 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Das brauchst du hier
+description: "Kurz wiederholt: woher Wörter kommen und wie Bedeutungen sich ändern."
+recap: [deutsch/erbwort-lehnwort-fremdwort, deutsch/bedeutungswandel]
+scope: |
+  Wiederholung: Erbwörter gab es im Deutschen schon immer, Lehnwörter kommen aus anderen Sprachen und sind angepasst,
+  Fremdwörter sehen noch fremd aus. Wörter können ihre Bedeutung im Lauf der Zeit ändern.
+blocks:
+  - type: text
+    text: |
+      **Erbwort, Lehnwort, Fremdwort:** Ein Erbwort gehört seit jeher zum Deutschen. Ein Lehnwort kam aus einer
+      anderen Sprache und hat sich angepasst. Ein Fremdwort sieht noch fremd aus.
+
+      **Bedeutungswandel:** Ein Wort kann heute etwas anderes bedeuten als früher.
+
+      Beides sind Formen des Sprachwandels. Jetzt fragst du nach den Gründen.

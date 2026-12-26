@@ -1,0 +1,4 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Sprachwandel
+summary: Warum Wörter und Formen sich ändern.
+pages: [brauchst-du, ursachen, frueher-heute]

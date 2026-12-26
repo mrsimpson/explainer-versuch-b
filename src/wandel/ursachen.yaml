@@ -1,0 +1,160 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Warum Sprache sich ändert
+description: Gründe für Sprachwandel nennen und an Beispielen erklären.
+competencies: [sprachwandel]
+scope: |
+  Sprache ändert sich, solange sie gesprochen wird. Gründe sind Kontakt mit anderen Sprachen (Fenster aus lateinisch
+  fenestra, chillen aus englisch to chill), neue Sachen und Techniken (Smartphone), Sprachökonomie, also Kürzen (Kita,
+  Akku), und digitale Kommunikation (googeln, liken, simsen). Auch die Norm, also was als richtig gilt, ändert sich.
+  Ein Wort kann zwei Gründe haben. Sprachwandel ist nicht Verfall.
+blocks:
+  - type: section
+    id: einstieg
+    title: Alt und neu
+    blocks:
+      - type: text
+        text: |
+          „Fenster“, „chillen“, „Smartphone“, „Kita“: vier deutsche Wörter. „Fenster“ sagt man seit über tausend
+          Jahren, „Smartphone“ erst seit kurzem. Warum kommen neue Wörter, und warum ändern sich alte?
+  - type: section
+    id: erklaerung
+    title: Fünf Gründe
+    blocks:
+      - type: text
+        text: |
+          Meist steckt ein Bedürfnis dahinter: etwas benennen, was man kennengelernt hat, oder etwas kürzer sagen. Die
+          Fragen in der Tabelle helfen dir.
+      - type: table
+        caption: Gründe für Sprachwandel
+        header: [Grund, Frage und Beispiel]
+        rowHeaders: true
+        rows:
+          - [Sprachkontakt, "Kam das Wort von außen? *Fenster* (lateinisch *fenestra*)"]
+          - [neue Sache oder Technik, "Gab es die Sache vorher nicht? *Smartphone*"]
+          - [Sprachökonomie, "Ist das Wort kürzer geworden? *Kita*, *Akku*"]
+          - [digitale Kommunikation, "Braucht man es im Netz? *googeln*, *liken*"]
+          - [Wandel der Norm, "Gilt heute, was früher als falsch galt? Mehr auf der nächsten Seite."]
+      - type: note
+        title: Merke
+        blocks:
+          - type: text
+            text: Sprachwandel ist kein Verfall. Er zeigt, was Menschen gerade brauchen.
+  - type: section
+    id: uebung
+    title: Übung
+    blocks:
+      - type: vue-component
+        id: steckbrief-ursache
+        component: Wortnetz
+        props:
+          modus: steckbrief
+          feld: Ursache
+          werte: [Sprachkontakt, neue Sache oder Technik, Sprachökonomie, digitale Kommunikation, Wandel der Norm]
+          tasks:
+            - wort: Fenster
+              herkunft: Aus lateinisch *fenestra*, „Öffnung in der Wand“.
+              zeit:
+                - { wann: 8. Jahrhundert, was: "vereinzelt finestra" }
+                - { wann: um 1000, was: fenstar }
+                - { wann: heute, was: Fenster }
+              wert: Sprachkontakt
+              hinweis: Frage dich, ob das Wort von außen kam, ob es die Sache vorher nicht gab oder ob es kürzer geworden ist.
+            - wort: chillen
+              herkunft: Aus englisch *to chill (out)*.
+              wert: Sprachkontakt
+              hinweis: Frage dich, ob das Wort von außen kam, ob es die Sache vorher nicht gab oder ob es kürzer geworden ist.
+            - wort: Kita
+              herkunft: Grundform „Kindertagesstätte“.
+              wert: Sprachökonomie
+              hinweis: Vergleiche mit der Grundform. Kam etwas von außen, ist die Sache neu oder wurde das Wort kürzer?
+            - wort: Akku
+              herkunft: Grundform „Akkumulator“.
+              wert: Sprachökonomie
+              hinweis: Vergleiche mit der Grundform. Kam etwas von außen, ist die Sache neu oder wurde das Wort kürzer?
+            - wort: googeln
+              herkunft: Aus dem Namen der Suchmaschine Google.
+              wert: digitale Kommunikation
+              hinweis: Wo tut man das, und seit wann ist das möglich?
+            - wort: simsen
+              herkunft: Aus „SMS“, englisch für „Kurznachrichtendienst“.
+              wert: digitale Kommunikation
+              hinweis: Wo tut man das, und seit wann ist das möglich?
+        examples:
+          accepted: [{ seed: 1, answer: { wert: Sprachkontakt } }]
+          rejected: [{ seed: 1, answer: { wert: Sprachökonomie } }]
+      - type: categorization
+        id: ursachen-sortieren
+        text: Ordne jedes Wort seinem wichtigsten Grund zu.
+        explanation: Manche Wörter haben zwei Gründe, etwa ein neues Gerät mit englischem Namen.
+        criterion: Grund für den Wandel
+        categories: [Sprachkontakt, neue Sache oder Technik, Sprachökonomie, digitale Kommunikation]
+        items:
+          - text: Smartphone
+            category: neue Sache oder Technik
+            hint: Warum brauchte man plötzlich ein Wort?
+            reason: Es gab ein neues Gerät.
+            alsoAccepted: [{ category: Sprachkontakt, reason: Der Name kommt aus dem Englischen. }]
+          - text: Uni
+            category: Sprachökonomie
+            hint: Vergleiche mit dem langen Wort dahinter.
+            reason: Kurz für Universität.
+          - text: liken
+            category: digitale Kommunikation
+            hint: Wo braucht man das Wort?
+            reason: Man tippt in sozialen Netzwerken auf „Gefällt mir“.
+            alsoAccepted: [{ category: Sprachkontakt, reason: Es kommt von englisch to like. }]
+          - text: Limo
+            category: Sprachökonomie
+            hint: Welches längere Wort steckt darin?
+            reason: Kurz für Limonade.
+      - type: single-choice
+        id: liken-genau
+        text: Welche Erklärung für „liken“ ist die genaueste?
+        options:
+          - text: Englisches Wort, das man braucht, weil es im Netz eine neue Handlung gibt.
+            correct: true
+            info: Hier wirken zwei Gründe zusammen.
+          - text: Ein Wort, das aus Bequemlichkeit gekürzt wurde.
+            correct: false
+            info: Es wurde nicht gekürzt.
+          - text: Ein altes deutsches Wort mit neuer Bedeutung.
+            correct: false
+            info: Es stammt aus dem Englischen.
+          - text: Ein Fehler, den bald niemand mehr macht.
+            correct: false
+            info: Das Wort ist Teil der Sprache.
+        explanation: Kontakt und digitale Kommunikation greifen oft ineinander.
+      - type: multiple-choice
+        id: wandel-aussagen
+        text: Welche Aussagen über Sprachwandel stimmen?
+        options:
+          - text: Sprachen ändern sich, solange Menschen sie benutzen.
+            correct: true
+            info: Jede Generation passt die Sprache an.
+          - text: Ein Wort kann aus zwei Gründen entstehen.
+            correct: true
+            info: Ein Beispiel ist „liken“.
+          - text: Wandel bedeutet, dass die Sprache schlechter wird.
+            correct: false
+            info: Wandel erfüllt neue Bedürfnisse. Er ist keine Bewertung.
+          - text: Nur Jugendliche verändern die Sprache.
+            correct: false
+            info: Alle Sprechenden verändern sie, etwa mit neuen Fachwörtern.
+        explanation: Wandel gehört zu jeder lebenden Sprache.
+      - type: single-choice
+        id: neues-ding
+        text: Ein neues Gerät bekommt ein neues Wort. Welche Frage zeigt am besten, dass das der Grund war?
+        options:
+          - text: Gab es die Sache vorher nicht?
+            correct: true
+            info: Ist die Sache neu, braucht die Sprache ein Wort für sie.
+          - text: Ist das Wort kürzer geworden?
+            correct: false
+            info: Das ist die Probe für Sprachökonomie.
+          - text: Kam das Wort von außen?
+            correct: false
+            info: Das zeigt Sprachkontakt, auch bei alten Sachen.
+          - text: Gilt es heute als richtig?
+            correct: false
+            info: Das fragt nach der Norm.
+        explanation: Jeder Grund hat seine eigene Probe.

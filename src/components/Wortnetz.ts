@@ -30,13 +30,13 @@ export interface Props {
   modus: "verbindungen" | "steckbrief";
   tasks: readonly Item[];
   /** verbindungen: the names of the connections. */
-  arten?: readonly string[];
+  arten?: readonly string[] | undefined;
   /** verbindungen: the test of each name, in the order of arten. */
-  proben?: readonly string[];
+  proben?: readonly string[] | undefined;
   /** steckbrief: the name of the field, Ursache or Wertung. */
-  feld?: string;
+  feld?: string | undefined;
   /** steckbrief: the values of the field. */
-  werte?: readonly string[];
+  werte?: readonly string[] | undefined;
 }
 
 export interface Task extends Item {

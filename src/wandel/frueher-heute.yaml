@@ -1,0 +1,136 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Früher und heute
+description: Wandel in der Grammatik erkennen und einen alten Text mit heutiger Sprache vergleichen.
+competencies: [sprachwandel]
+scope: |
+  Auch Grammatik und Schreibung wandeln sich: Starke Verben werden schwach (buk wird backte), in der Umgangssprache
+  steht nach wegen oft der Dativ (wegen dem Regen), in der Standardsprache der Genitiv (wegen des Regens). Der Anfang
+  des Märchens „Der Froschkönig“ (1857) zeigt alte Schreibung (daß, fieng, Rath), alte Wörter (Spielwerk) und anderen
+  Satzbau (dessen Töchter waren alle schön).
+blocks:
+  - type: section
+    id: einstieg
+    title: Ein Märchen von 1857
+    blocks:
+      # reading-text
+      - type: quote
+        text: In den alten Zeiten, wo das Wünschen noch geholfen hat, lebte ein König, dessen Töchter waren alle schön, aber die jüngste war so schön, daß die Sonne selber, die doch so vieles gesehen hat, sich verwunderte so oft sie ihr ins Gesicht schien.
+        origin: { author: Brüder Grimm, work: Der Froschkönig oder der eiserne Heinrich, year: 1857 }
+        source: https://de.wikisource.org/wiki/Der_Froschk%C3%B6nig_oder_der_eiserne_Heinrich_(1857)
+        licence: gemeinfrei
+      - type: text
+        text: Du verstehst den Text, aber er klingt anders. Woran liegt das?
+  - type: section
+    id: erklaerung
+    title: Was sich ändern kann
+    blocks:
+      - type: table
+        caption: Vier Arten von Unterschied
+        header: [Art, früher, heute]
+        rowHeaders: true
+        rows:
+          - [Schreibung, daß, dass]
+          - [Verbform, buk, backte]
+          - [Wort, Spielwerk, Spielzeug]
+          - [Satzbau, dessen Töchter waren alle schön, dessen Töchter alle schön waren]
+      - type: text
+        text: |
+          Bei „backte“ folgt ein starkes Verb der Mehrheit: Es bildet die Vergangenheit mit **-te**, ohne den Vokal zu
+          ändern. Die alte Form „buk“ klingt heute altmodisch.
+      - type: text
+        text: |
+          Nach **wegen** steht in der Standardsprache der Genitiv: „wegen des Regens“. In der Umgangssprache hörst du oft
+          „wegen dem Regen“. Vielleicht wird daraus einmal die Norm. Heute passt die Form ins Gespräch, nicht in den
+          Aufsatz.
+  - type: section
+    id: uebung
+    title: Übung
+    blocks:
+      - type: matching
+        id: alt-neu
+        text: Was entspricht heute der alten Form?
+        explanation: Die Formen links stehen so in alten Texten oder klingen altmodisch.
+        pairs:
+          - { left: buk, right: backte }
+          - { left: fieng, right: fing }
+          - { left: Rath, right: Rat }
+          - { left: Spielwerk, right: Spielzeug }
+      - type: categorization
+        id: art-des-unterschieds
+        text: Was hat sich jeweils geändert?
+        explanation: Wandel betrifft Schreibung, Wörter und Grammatik.
+        criterion: Art des Unterschieds
+        categories: [Schreibung, Wort, Grammatik]
+        items:
+          - {
+              text: "Rath wird Rat",
+              category: Schreibung,
+              hint: Ändert sich der Klang?,
+              reason: Nur die Buchstaben ändern sich.,
+            }
+          - {
+              text: "Spielwerk wird Spielzeug",
+              category: Wort,
+              hint: Heißt das Ding heute noch genauso?,
+              reason: Heute sagt man ein anderes Wort.,
+            }
+          - {
+              text: "buk wird backte",
+              category: Grammatik,
+              hint: Wie bildet das Verb die Vergangenheit?,
+              reason: Die Verbform ändert sich.,
+            }
+          - {
+              text: "wegen des wird wegen dem",
+              category: Grammatik,
+              hint: Welcher Fall steht hier?,
+              reason: Der Fall nach wegen ändert sich.,
+            }
+      - type: single-choice
+        id: entschuldigung
+        text: Du schreibst eine Entschuldigung an die Schulleitung. Was passt?
+        options:
+          - text: Wegen eines Arzttermins fehlte ich gestern.
+            correct: true
+            info: Im formellen Schreiben steht nach wegen der Genitiv.
+          - text: Wegen einem Arzttermin fehlte ich gestern.
+            correct: false
+            info: Der Dativ gehört zur Umgangssprache.
+          - text: Wegen einen Arzttermin fehlte ich gestern.
+            correct: false
+            info: Nach wegen steht nie der Akkusativ.
+          - text: Wegen ein Arzttermin fehlte ich gestern.
+            correct: false
+            info: Nach wegen braucht das Wort einen Fall.
+        explanation: Die Form richtet sich nach der Situation. Das ist heute die Norm.
+      - type: true-false
+        id: dativ-immer-falsch
+        text: "„Wegen dem Regen“ ist in jeder Situation ein Fehler."
+        answer: false
+        explanation: In der Umgangssprache ist der Dativ üblich. In der Standardsprache erwartet man den Genitiv.
+  - type: section
+    id: schreiben
+    title: Vergleiche selbst
+    blocks:
+      - type: open-task
+        id: froschkoenig-vergleich
+        task: |
+          Nenne drei Unterschiede zwischen diesem Satz und heutiger Sprache. Erkläre jeden: Was hat sich geändert, die
+          Schreibung, ein Wort oder die Grammatik?
+        material:
+          - type: quote
+            text: "„Ach, du bists, alter Wasserpatscher,“ sagte sie, „ich weine über meine goldene Kugel, die mir in den Brunnen hinab gefallen ist.“ „Sei still und weine nicht“, antwortete der Frosch, „ich kann wohl Rath schaffen, aber was gibst du mir, wenn ich dein Spielwerk wieder heraufhole“?"
+            origin: { author: Brüder Grimm, work: Der Froschkönig oder der eiserne Heinrich, year: 1857 }
+            source: https://de.wikisource.org/wiki/Der_Froschk%C3%B6nig_oder_der_eiserne_Heinrich_(1857)
+            licence: gemeinfrei
+        points:
+          - text: Du nennst drei Stellen aus diesem Text.
+            source: /wandel/frueher-heute/#erklaerung
+          - text: Du sagst bei jeder Stelle, ob sich Schreibung, Wort oder Grammatik geändert haben.
+            source: /wandel/frueher-heute/#erklaerung
+          - text: Du schreibst bei jeder Stelle, wie man es heute sagen oder schreiben würde.
+            source: /wandel/frueher-heute/#erklaerung
+        solution: |
+          „du bists“: heute „du bist es“, eine andere Schreibung mit Kürzung. „Rath“: heute „Rat“, die Schreibung hat
+          sich geändert. „Spielwerk“: heute „Spielzeug“, ein anderes Wort. „hinab gefallen“: heute „hinabgefallen“, die
+          Schreibung.
