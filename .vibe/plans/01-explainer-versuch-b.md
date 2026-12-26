@@ -276,7 +276,7 @@ Kapitelordner anlegen, Seiten in `chapter.yaml`, Kapitel in `src/app.yaml`, Aufg
 - [x] **Checkpoint:** the pattern page. Show the creator the page and ask whether the others may follow it. Stop
       and wait. A change: change the pattern first.
       Creator: Angenommen, wie du es vorschlägst. Offene Fragen entscheidest du selbst und schreibst sie in den Plan.
-- [ ] Komponenten Regler, ReglerLeiste und Wortnetz mit Logik und Tests bauen.
+- [x] Komponenten Regler, ReglerLeiste und Wortnetz mit Logik und Tests bauen.
 - [ ] Stil.ts, StilUmbau, StilRegler und WirkRegler mit Tests über viele Seeds bauen.
 - [ ] Kapitel 1 Sprachwandel: Wiederholungsseite, ursachen, frueher-heute.
 - [ ] Kapitel 2 Dialekt: Wiederholungsseite, merkmale, passend.
