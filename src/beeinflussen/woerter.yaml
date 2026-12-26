@@ -1,0 +1,139 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Wörter, die lenken
+description: Beschönigende, abwertende und Schlagwörter erkennen und ihre Wirkung begründen.
+competencies: [manipulation-durch-sprache]
+scope: |
+  Manipulative Sprache lenkt die Meinung, ohne Gründe zu nennen. Ein beschönigendes Wort (Euphemismus) klingt
+  harmloser als die Sache, etwa Preisanpassung für Preiserhöhung. In diesem Netz heißt eine solche Wertung
+  „aufwertend“. Ein Schlagwort wie Freiheit oder Zukunft klingt groß, sagt aber nicht, was genau gemeint ist. Ob ein
+  Wort beschönigt, hängt vom Zusammenhang ab. In der Physik ist „freisetzen“ ein sachliches Fachwort.
+blocks:
+  - type: section
+    id: einstieg
+    title: Zwei Plakate
+    blocks:
+      - type: table
+        caption: Zwei Aushänge zum selben Vorgang
+        rowHeaders: true
+        rows:
+          - [Aushang A, "Wir passen die Preise an."]
+          - [Aushang B, "Das Essen wird teurer."]
+      - type: text
+        text: Beide Aushänge meinen dasselbe. Welcher klingt so, als wäre nichts Besonderes passiert, und warum?
+  - type: section
+    id: erklaerung
+    title: Was ein Wort mitbringt
+    blocks:
+      - type: table
+        caption: Drei Arten, mit Wörtern zu lenken
+        header: [Mittel, Beispiel und Wirkung]
+        rowHeaders: true
+        rows:
+          - [beschönigendes Wort, "*freisetzen* statt entlassen: Es klingt nach Freiheit."]
+          - [abwertendes Wort, "*Gekritzel* statt Zeichnung: Es macht die Sache klein."]
+          - [Schlagwort, "*Zukunft*, *Freiheit*, *Chaos*: Sie wecken Gefühle und sagen nichts Genaues."]
+      - type: text
+        text: |
+          Prüfe ein Wort so: **Gibt es ein zweites Wort für dieselbe Sache?** Klingen beide gleich? Wenn eines
+          freundlicher oder schlimmer klingt, lenkt es.
+  - type: section
+    id: uebung
+    title: Übung
+    blocks:
+      - type: vue-component
+        id: netz-wertung
+        component: Wortnetz
+        props:
+          modus: steckbrief
+          feld: Wertung
+          werte: [aufwertend, neutral, abwertend]
+          tasks:
+            - wort: Preisanpassung
+              satz: "Aushang: Ab Montag gibt es eine Preisanpassung in der Mensa."
+              nachbarn: [Preiserhöhung]
+              wert: aufwertend
+              hinweis: "„Preisanpassung“ und „Preiserhöhung“ meinen dasselbe. „Anpassung“ klingt harmlos."
+            - wort: Nullwachstum
+              satz: Die Firma meldet ein Nullwachstum.
+              nachbarn: [Stillstand]
+              wert: aufwertend
+              hinweis: "„Nullwachstum“ und „Stillstand“ meinen dasselbe. „Wachstum“ im Wort klingt, als ginge es voran."
+            - wort: freisetzen
+              satz: Das Werk will 40 Leute freisetzen.
+              nachbarn: [entlassen]
+              wert: aufwertend
+              hinweis: "„freisetzen“ und „entlassen“ meinen dasselbe. „frei“ klingt nach Gewinn."
+            - wort: Gekritzel
+              satz: "Er sagt über Lenas Bild: So ein Gekritzel."
+              nachbarn: [Zeichnung]
+              wert: abwertend
+              hinweis: "„Gekritzel“ und „Zeichnung“ meinen dasselbe Blatt. „Gekritzel“ sagt, es sei nichts wert."
+            - wort: Preiserhöhung
+              satz: Ab Montag gilt eine Preiserhöhung um 40 Cent.
+              nachbarn: [Preisanpassung]
+              wert: neutral
+              hinweis: "„Preiserhöhung“ sagt, was geschieht. Das harmlosere Wort dafür ist „Preisanpassung“."
+        examples:
+          accepted: [{ seed: 1, answer: { wert: aufwertend } }]
+          rejected: [{ seed: 1, answer: { wert: neutral } }]
+      - type: matching
+        id: harmlos-direkt
+        text: Welches harmlose Wort steht für welche direkte Sache?
+        explanation: Das harmlose Wort lässt das Unangenehme weg. Sag die Sache direkt, dann siehst du sie.
+        pairs:
+          - { left: Preisanpassung, right: Preiserhöhung }
+          - { left: freisetzen, right: entlassen }
+          - { left: Nullwachstum, right: Stillstand }
+      - type: single-choice
+        id: freisetzen-physik
+        text: In welchem Satz ist „freisetzen“ kein beschönigendes Wort?
+        options:
+          - text: Bei der Verbrennung wird Energie freigesetzt.
+            correct: true
+            info: Hier ist es ein sachliches Wort der Physik und Chemie.
+          - text: Die Firma setzt 40 Beschäftigte frei.
+            correct: false
+            info: Hier verdeckt es, dass Menschen ihre Stelle verlieren.
+          - text: Wir setzen Mitarbeiter für neue Chancen frei.
+            correct: false
+            info: Das „neue Chancen“ verstärkt die Beschönigung noch.
+          - text: Die Schule setzt ihre Reinigungskräfte frei.
+            correct: false
+            info: Auch hier geht es um Kündigungen.
+        explanation: Dasselbe Wort kann sachlich oder verhüllend sein. Frage immer nach der Sache.
+      - type: multiple-choice
+        id: schlagwoerter
+        text: Welche Sätze arbeiten mit einem Schlagwort, ohne zu sagen, was genau gemeint ist?
+        options:
+          - text: Für die Zukunft unserer Kinder!
+            correct: true
+            info: Was für die Zukunft getan wird, bleibt offen.
+          - text: Freiheit statt Verbote!
+            correct: true
+            info: Welche Verbote und welche Freiheit, steht nicht da.
+          - text: Die Mensa öffnet künftig um 12 Uhr statt um 11.30 Uhr.
+            correct: false
+            info: Uhrzeit und Vorgang sind genau genannt.
+          - text: Seit März fährt die Linie 7 einmal in der Stunde.
+            correct: false
+            info: Eine nachprüfbare Angabe.
+        explanation: Ein Schlagwort kann in einem Text mit Gründen harmlos sein. Allein ersetzt es die Gründe.
+  - type: section
+    id: schreiben
+    title: Sag es direkt
+    blocks:
+      - type: open-task
+        id: aushang-direkt
+        task: |
+          Ein Aushang sagt: „Im Zuge unserer Zukunftsstrategie passen wir die Getränkepreise an.“ Schreibe ihn
+          informierend. Nenne dann ein Wort, das du gestrichen oder ersetzt hast, und was es bewirken sollte.
+        points:
+          - text: Dein Satz sagt direkt, dass etwas teurer wird.
+            source: /beeinflussen/woerter/#erklaerung
+          - text: Das Schlagwort „Zukunftsstrategie“ ist weg oder durch einen Grund ersetzt.
+            source: /beeinflussen/woerter/#erklaerung
+          - text: Du erklärst die Wirkung eines gestrichenen Wortes.
+            source: /beeinflussen/woerter/#erklaerung
+        solution: |
+          „Die Getränke kosten ab nächstem Monat mehr.“ Gestrichen ist „anpassen“: Es klingt, als sei die Änderung
+          selbstverständlich und klein. Auch „Zukunftsstrategie“ fällt weg, weil es keinen Grund nennt.

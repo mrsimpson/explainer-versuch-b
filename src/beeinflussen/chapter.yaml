@@ -1,0 +1,4 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Manipulation durch Sprache
+summary: Wörter, Fragen und Verallgemeinerungen, die lenken, erkennen und sachlich umschreiben.
+pages: [brauchst-du, woerter, saetze]

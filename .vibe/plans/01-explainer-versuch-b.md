@@ -4,7 +4,7 @@
 archetype: explainer
 phase: code
 prePushFailures: 0
-failedChecks: { checks-pass: 7 }
+failedChecks: { checks-pass: 8 }
 ---
 
 # Plan: explainer-versuch-b, first version
@@ -282,7 +282,7 @@ Kapitelordner anlegen, Seiten in `chapter.yaml`, Kapitel in `src/app.yaml`, Aufg
 - [x] Kapitel 2 Dialekt: Wiederholungsseite, merkmale, passend.
 - [x] Kapitel 3 Stil und Fachsprache: Wiederholungsseite, erkennen, umformen, fachsprache.
 - [x] Kapitel 4: Seite ebenen/streit.
-- [ ] Kapitel 5 Beeinflussung: Wiederholungsseite, woerter, saetze.
+- [x] Kapitel 5 Beeinflussung: Wiederholungsseite, woerter, saetze.
 - [ ] Kapitel 6 Abwertende Sprache: muster, vermeiden.
 <!-- tasks: pages (8 added): the other pages or screens, after the pattern -->
 - [ ] Update the content guide so that it describes the app as built (`app-content-matches`).

@@ -1,0 +1,20 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Das brauchst du hier
+description: "Kurz wiederholt: Nachricht und Kommentar, rhetorische Figuren."
+recap: [deutsch/nachricht-und-kommentar, deutsch/rhetorische-figuren]
+scope: |
+  Wiederholung: Eine Nachricht informiert über ein Ereignis, ein Kommentar sagt, was die schreibende Person davon hält.
+  Eine rhetorische Frage erwartet keine Antwort, eine Klimax steigert, eine Antithese stellt Gegensätze gegenüber.
+blocks:
+  - type: text
+    text: |
+      **Nachricht und Kommentar:** Die Nachricht sagt, was war: *Die Mensa erhöht den Preis.* Der Kommentar wertet:
+      *Das ist eine Zumutung.*
+  - type: table
+    caption: Drei rhetorische Figuren
+    header: [Figur, Beispiel]
+    rowHeaders: true
+    rows:
+      - [Rhetorische Frage, "„Wer will denn so etwas?“ Die Antwort steht schon fest."]
+      - [Klimax, "„Es ist schlecht, ärgerlich, eine Katastrophe.“ Jedes Wort ist stärker."]
+      - [Antithese, "„Wenig Zeit, viele Aufgaben.“ Gegensätze nebeneinander."]

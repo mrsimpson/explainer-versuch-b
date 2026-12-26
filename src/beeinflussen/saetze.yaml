@@ -1,0 +1,146 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Sätze, die lenken
+description: Suggestive Fragen und Verallgemeinerungen erkennen, einordnen und sachlich umschreiben.
+competencies: [manipulation-durch-sprache]
+scope: |
+  Eine suggestive Frage legt die Antwort nahe, etwa „Sie wollen doch auch nicht, dass …?“. Eine Verallgemeinerung mit
+  „alle“, „nie“ oder „jeder weiß“ behauptet Zustimmung, die niemand geprüft hat. Auf dem Regler „informieren –
+  beeinflussen“ rückt ein Satz nach rechts, je mehr Mittel er nutzt. Ein Mittel allein macht einen Text noch nicht
+  falsch. Er kann trotzdem wahr sein.
+blocks:
+  - type: section
+    id: einstieg
+    title: Eine Frage mit fester Antwort
+    blocks:
+      - type: quote
+        text: Sie wollen doch auch nicht, dass Ihre Goldfische weiter ohne Sonnenbrille leben?
+        origin:
+          author: eine Werbung für Goldfischzubehör
+        source: eigenes Beispiel
+        licence: CC0-1.0
+      - type: text
+        text: Kannst du „Doch, das will ich“ antworten, ohne komisch dazustehen? Was wurde nie begründet?
+  - type: section
+    id: erklaerung
+    title: Fragen und Verallgemeinerungen
+    blocks:
+      - type: table
+        caption: Mittel und die Frage, die sie entlarvt
+        header: [Mittel, So prüfst du es]
+        rowHeaders: true
+        rows:
+          - [suggestive Frage, "Kannst du auch anders antworten?"]
+          - [Verallgemeinerung, "Gilt das wirklich für alle, und wer hat sie gefragt?"]
+          - [Schlagwort, "Wird ein Grund genannt, oder klingt es nur gut?"]
+          - [rhetorische Frage, "Wird eine Antwort erwartet, oder steht sie fest?"]
+      - type: text
+        text: |
+          Ein Text, der **informiert**, nennt, was war, und gibt Gründe. Ein Text, der **beeinflusst**, drängt zu einer
+          Meinung.
+  - type: section
+    id: uebung
+    title: Übung
+    blocks:
+      - type: vue-component
+        id: regler-wirkung
+        component: WirkRegler
+        examples:
+          accepted:
+            - seed: 1
+              answer: { stufe: 4, mittel: [Schlagwort, suggestive Frage, Verallgemeinerung] }
+          rejected:
+            - seed: 1
+              answer: { stufe: 1, mittel: [] }
+      - type: multiple-choice
+        id: leserbrief
+        material:
+          - type: quote
+            text: |
+              Ab Montag soll der Schulhof neu gepflastert werden. Jeder vernünftige Mensch weiß, dass das Geld
+              verschwendet ist. Wollen wir wirklich zusehen, wie alles den Bach runtergeht? Der Umbau dauert vier Wochen.
+            origin:
+              author: ein erfundener Leserbrief
+            source: eigenes Beispiel
+            licence: CC0-1.0
+        text: Welche Stellen in diesem Leserbrief beeinflussen, statt zu informieren?
+        options:
+          - text: „Ab Montag soll der Schulhof neu gepflastert werden.“
+            correct: false
+            info: Eine nachprüfbare Angabe.
+          - text: „Jeder vernünftige Mensch weiß …“
+            correct: true
+            info: Verallgemeinerung. Wer widerspricht, gilt schon als unvernünftig.
+          - text: „Wollen wir wirklich zusehen …?“
+            correct: true
+            info: Suggestive Frage. Die Antwort „ja“ wäre kaum möglich.
+          - text: „Der Umbau dauert vier Wochen.“
+            correct: false
+            info: Eine nachprüfbare Angabe.
+        explanation: Ein Kommentar darf werten. Er soll aber Gründe nennen, statt Zustimmung zu behaupten.
+      - type: categorization
+        id: info-oder-lenkung
+        text: Informiert der Satz, oder beeinflusst er?
+        explanation: Entscheidend ist, ob eine Angabe nachprüfbar ist oder ob der Satz zu einer Meinung drängt.
+        criterion: Absicht
+        categories: [informiert, beeinflusst]
+        items:
+          - {
+              text: "„Die Bibliothek schließt am Freitag um 14 Uhr.“",
+              category: informiert,
+              hint: "Kann man das nachprüfen?",
+              reason: Eine Zeitangabe ohne Wertung.,
+            }
+          - {
+              text: "„Alle wissen doch, dass Lesen out ist.“",
+              category: beeinflusst,
+              hint: "Wer hat das gezählt?",
+              reason: "Eine Verallgemeinerung mit „alle“.",
+            }
+          - {
+              text: "„In der 9b fehlen heute drei Kinder.“",
+              category: informiert,
+              hint: "Kann man das nachprüfen?",
+              reason: Eine Zahl.,
+            }
+          - {
+              text: "„Du willst doch nicht, dass wir verlieren, oder?“",
+              category: beeinflusst,
+              hint: "Welche Antwort bleibt dir?",
+              reason: Eine suggestive Frage.,
+            }
+      - type: single-choice
+        id: klimax
+        text: Welcher Satz steigert Stufe für Stufe, um Druck zu machen?
+        options:
+          - text: Das ist ärgerlich, unfair, ein Skandal!
+            correct: true
+            info: "Eine Klimax: Jedes Wort ist stärker als das davor."
+          - text: Ärgerlich für die einen, egal für die anderen.
+            correct: false
+            info: Das ist eine Antithese mit Gegensätzen.
+          - text: Die Sache ist noch nicht entschieden.
+            correct: false
+            info: Eine nüchterne Aussage.
+          - text: Wer will das schon?
+            correct: false
+            info: Eine rhetorische Frage, keine Steigerung.
+        explanation: Die Klimax erhöht den Eindruck, ohne einen Grund hinzuzufügen.
+  - type: section
+    id: schreiben
+    title: Schreibe informierend
+    blocks:
+      - type: open-task
+        id: frage-umschreiben
+        task: |
+          Ein Plakat fragt: „Du willst doch auch nicht, dass unsere Schule im Chaos versinkt? Jeder weiß: Handys raus!“
+          Schreibe das Anliegen informierend mit einem Grund. Nenne zwei Mittel, die du entfernt hast.
+        points:
+          - text: Du nennst das Anliegen ohne Frage, die eine Antwort vorgibt.
+            source: /beeinflussen/saetze/#erklaerung
+          - text: Du nennst einen nachprüfbaren Grund.
+            source: /beeinflussen/saetze/#erklaerung
+          - text: Du benennst zwei entfernte Mittel.
+            source: /beeinflussen/saetze/#erklaerung
+        solution: |
+          „Ich schlage vor, Handys im Unterricht auszuschalten, weil Nachrichten die Aufmerksamkeit unterbrechen.“
+          Entfernt sind die suggestive Frage und die Verallgemeinerung „Jeder weiß“, außerdem das Schlagwort „Chaos“.
